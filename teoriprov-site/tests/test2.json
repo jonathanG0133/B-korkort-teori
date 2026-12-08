@@ -1,0 +1,912 @@
+[
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Förbud mot infart med fordon",
+      "Förbud mot trafik med fordon i båda riktningarna",
+      "Enkelriktad trafik",
+      "Förbud mot att stanna och parkera"
+    ],
+    "e": "Du får inte köra in på vägen från det här hållet. Märket sitter ofta där en enkelriktad gata slutar.",
+    "i": "sign-infart-forbjuden",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid märket?",
+    "o": [
+      "Inga fordon får köras där, i någon riktning",
+      "Fordon får köras in, men bara i en riktning",
+      "Motorfordon är förbjudna, men cykel och moped är tillåtna",
+      "Alla fordon får köra in, men ingen får parkera där"
+    ],
+    "e": "Förbud mot trafik med fordon gäller alla fordon, även cykel, i båda riktningarna. Gående får gå där.",
+    "i": "sign-fordonstrafik-forbjuden",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du kör förbi märket och kommer ikapp en cyklist. Får du köra om cyklisten?",
+    "o": [
+      "Ja, det gäller bara motordrivna fordon med fler än två hjul",
+      "Nej, förbudet gäller omkörning av alla fordon, även cyklar och mopeder",
+      "Ja, men bara om cyklisten håller lägre fart än 20 km/h",
+      "Nej, förbudet gäller alla fordon utom moped klass II"
+    ],
+    "e": "Förbud mot omkörning gäller omkörning av motordrivna fordon med fler än två hjul. Cykel, moped och motorcykel utan sidvagn får köras om när det är säkert.",
+    "i": "sign-omkorning-forbjuden",
+    "s": "Märke och cyklist"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Förbud mot omkörning",
+      "Mötande trafik har företräde",
+      "Förbud mot trafik med motorfordon",
+      "Varning för omkörande fordon"
+    ],
+    "e": "Märket förbjuder omkörning av motordrivna fordon med fler än två hjul.",
+    "i": "sign-omkorning-forbjuden",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du vill släppa av en passagerare precis vid märket. Får du stanna?",
+    "o": [
+      "Ja, att stanna för på- och avstigning är tillåtet",
+      "Nej, märket förbjuder att stanna och parkera",
+      "Ja, men bara om du har varningsblinkers påslagna",
+      "Nej, bara taxi och buss får stanna vid märket"
+    ],
+    "e": "Märket förbjuder parkering. Ett kort stopp för på- eller avstigning eller för lastning räknas inte som parkering.",
+    "i": "sign-parkering-forbjuden",
+    "s": "Stanna vid märke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Var gäller märket om ingen tilläggstavla anger något annat?",
+    "o": [
+      "På den sida av vägen där märket står, fram till nästa korsning",
+      "På båda sidor av vägen, fram till nästa korsning",
+      "På den sida där märket står, och 100 meter framåt från märket",
+      "På hela gatan, tills ett P-märke upphäver förbudet"
+    ],
+    "e": "Parkeringsförbudet gäller på den sida av vägen där märket är uppsatt och fram till nästa korsning, om inget annat anges.",
+    "i": "sign-parkering-forbjuden",
+    "s": "Märkets räckvidd"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid märket?",
+    "o": [
+      "Du får varken stanna eller parkera här",
+      "Du får inte parkera, men kort avstigning är tillåten",
+      "Du får parkera högst en timme",
+      "Du får stanna men bara för lastning"
+    ],
+    "e": "Märket betyder förbud mot att stanna och parkera. Undantag är bara stopp för att undvika fara eller på grund av trafiken, till exempel i kö.",
+    "i": "sign-stopp-forbjuden",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Plats där parkering är tillåten",
+      "Förbud mot parkering",
+      "Plats där bara buss får parkera",
+      "Plats där bara taxi får stanna"
+    ],
+    "e": "P-märket visar en plats där parkering är tillåten. Tilläggstavlor kan begränsa tid eller fordonsslag.",
+    "i": "sign-parkering",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för annan fara än de som har egna märken",
+      "Förbud mot omkörning på en kortare vägsträcka",
+      "Väjningsplikt mot trafik från höger i nästa korsning",
+      "Varning för stopplikt i nästa korsning"
+    ],
+    "e": "Varningsmärket med utropstecken används för faror som saknar eget märke. En tilläggstavla talar ofta om vilken fara det gäller.",
+    "i": "sign-varning",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du ser märket i skymningen. Vad är klokast att göra?",
+    "o": [
+      "Sänka farten och spana längs vägkanterna",
+      "Köra på helljus även när du möter bilar",
+      "Hålla farten men köra närmare mittlinjen",
+      "Blända av så att djuren inte bländas"
+    ],
+    "e": "Märket varnar för älg på vägen. Risken är störst i gryning och skymning, och lägre fart ger kortare stoppsträcka.",
+    "i": "sign-varning-alg",
+    "s": "Märke i skymning"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för farlig kurva",
+      "Påbjuden körriktning åt höger",
+      "Varning för vägkorsning",
+      "Slut på huvudled"
+    ],
+    "e": "Märket varnar för en kurva som kan vara svår att se eller kräver lägre fart.",
+    "i": "sign-varning-kurva",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad varnar märket för?",
+    "o": [
+      "Järnvägskorsning med bommar",
+      "Obevakad järnvägskorsning",
+      "Spårvagnar som kör på gatan",
+      "Vägarbete med tunga fordon"
+    ],
+    "e": "Märket med grinden varnar för en järnvägskorsning med bommar längre fram.",
+    "i": "sign-varning-jarnvag",
+    "s": "Varningsmärke"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du vill parkera nära ett övergångsställe. Hur nära får du som närmast stanna före det?",
+    "o": [
+      "10 meter före",
+      "5 meter före, om ingen gående syns",
+      "15 meter före övergångsstället",
+      "20 meter före, mätt från vägmärket"
+    ],
+    "e": "Du får inte stanna eller parkera på ett övergångsställe eller inom 10 meter före det.",
+    "i": "sign-overgangsstalle",
+    "s": "Nära övergångsställe"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Hur nära en korsning får du som närmast stanna eller parkera?",
+    "o": [
+      "10 meter från korsande körbanas närmaste ytterkant",
+      "5 meter från korsande körbanas närmaste ytterkant",
+      "20 meter från vägmärkena som står före korsningen",
+      "15 meter från mitten av den korsande vägen"
+    ],
+    "e": "Du får inte stanna eller parkera i en korsning eller inom 10 meter från den korsande körbanans närmaste ytterkant.",
+    "i": "intersection",
+    "s": "Nära korsning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du ska parkera på en dubbelriktad gata. Var ska bilen stå?",
+    "o": [
+      "På höger sida i färdriktningen",
+      "På den sida där det finns mest plats",
+      "På vänster sida om det är närmare din port",
+      "På valfri sida om gatan är bred"
+    ],
+    "e": "Du ska stanna och parkera på höger sida i färdriktningen. På en enkelriktad gata får du använda båda sidorna.",
+    "i": "parking",
+    "s": "Parkera dubbelriktat"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du stannar vid vägkanten, stänger av motorn och går in i en butik i tre minuter. Vad har du gjort?",
+    "o": [
+      "Parkerat",
+      "Stannat för lastning",
+      "Stannat, eftersom det är under fem minuter",
+      "Gjort ett uppehåll som inte räknas"
+    ],
+    "e": "Varje uppehåll som inte beror på trafiken, fara, på- och avstigning eller lastning och lossning är parkering, hur kort det än är.",
+    "i": "parking",
+    "s": "Stanna eller parkera"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vilket av följande räknas som att stanna, inte att parkera?",
+    "o": [
+      "Att släppa av en passagerare",
+      "Att ta en paus och äta i bilen",
+      "Att gå in och betala i en kiosk",
+      "Att ringa ett samtal vid vägkanten"
+    ],
+    "e": "På- och avstigning samt lastning och lossning räknas som att stanna. Andra uppehåll räknas som parkering.",
+    "i": "car",
+    "s": "Stanna, parkera"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Får du parkera framför en infart till en fastighet?",
+    "o": [
+      "Nej, det är förbjudet",
+      "Ja, om du sitter kvar i bilen",
+      "Ja, om det tar kortare än fem minuter",
+      "Ja, om infarten saknar grind"
+    ],
+    "e": "Det är förbjudet att parkera framför en infart till en fastighet, eftersom fordon måste kunna köra in och ut.",
+    "i": "parking",
+    "s": "Framför infart"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Får du stanna bilen på en cykelbana för att snabbt lämna ett paket?",
+    "o": [
+      "Nej, där får du varken stanna eller parkera",
+      "Ja, om det tar under en minut och du sitter kvar",
+      "Ja, om du slår på varningsblinkers under tiden",
+      "Ja, om inga cyklister syns i närheten"
+    ],
+    "e": "Bilar får inte stannas eller parkeras på cykelbana eller gångbana.",
+    "i": "bicycle",
+    "s": "På cykelbana"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör på motorväg och vill titta på kartan. Får du stanna på vägrenen?",
+    "o": [
+      "Nej, där får du bara stanna vid fara eller motorstopp",
+      "Ja, om du slår på varningsblinkers och stannar kort",
+      "Ja, i högst fem minuter om bilen står på vägrenen",
+      "Ja, om du ställer ut en varningstriangel bakom bilen"
+    ],
+    "e": "På motorväg är det förbjudet att stanna och parkera utom på särskilda parkeringsplatser. Undantag gäller vid fara eller motorstopp.",
+    "i": "motorway",
+    "s": "Motorvägens vägren"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Alla platser längs kanten är upptagna. Får du ställa bilen bredvid en parkerad bil, i andra ledet?",
+    "o": [
+      "Nej, bilen ska stå vid vägkanten och parallellt med den",
+      "Ja, om du sitter kvar i bilen och kan flytta den direkt",
+      "Ja, om du slår på varningsblinkers medan du står där",
+      "Ja, om gatan är enkelriktad och har två körfält"
+    ],
+    "e": "Ett fordon som stannas eller parkeras ska stå vid vägkanten och parallellt med vägen, om inte annat är markerat.",
+    "i": "parking",
+    "s": "Dubbelparkering"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer till en cirkulationsplats med märkena väjningsplikt och cirkulationsplats. Vem har företräde?",
+    "o": [
+      "Fordon som redan kör i cirkulationsplatsen",
+      "Du, eftersom de andra kommer från vänster",
+      "Fordon från infarten till höger om dig",
+      "Den som först når cirkulationsplatsen"
+    ],
+    "e": "Väjningsplikten vid infarten betyder att du ska lämna företräde åt fordon som redan är inne i cirkulationsplatsen.",
+    "i": "roundabout",
+    "s": "Företräde i cirkulation"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du är inne i en cirkulationsplats och ska ta nästa utfart. Hur visar du det?",
+    "o": [
+      "Blinkar höger innan du kör ut",
+      "Blinkar vänster tills du är ute",
+      "Du behöver inte blinka i en cirkulationsplats",
+      "Slår kort på varningsblinkers"
+    ],
+    "e": "Du ska visa med körriktningsvisaren åt höger när du lämnar cirkulationsplatsen, så att andra förstår vad du gör.",
+    "i": "roundabout",
+    "s": "Lämna cirkulation"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "I vilken riktning kör du runt i en cirkulationsplats?",
+    "o": [
+      "Moturs, med mittön på din vänstra sida",
+      "Medurs, med mittön på din högra sida",
+      "Den kortaste vägen till din utfart, åt valfritt håll",
+      "Medurs om ingen annan trafik finns i cirkulationen"
+    ],
+    "e": "Märket för cirkulationsplats visar att trafiken kör moturs runt mittön.",
+    "i": "sign-cirkulation",
+    "s": "Cirkulationens riktning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vad betyder fast gult sken i en trafiksignal?",
+    "o": [
+      "Stopp, om du kan stanna utan fara",
+      "Kör, rött kommer först om några sekunder",
+      "Kör vidare om korsningen ser fri ut",
+      "Kör vidare med särskild försiktighet"
+    ],
+    "e": "Fast gult betyder stopp. Är du så nära att du inte kan stanna säkert får du köra vidare.",
+    "i": "traffic-light",
+    "s": "Gult sken"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Signalen visar rött och gult samtidigt. Vad gäller?",
+    "o": [
+      "Du ska stå kvar, grönt kommer strax",
+      "Du får köra om korsningen är fri",
+      "Signalen är ur funktion",
+      "Du får svänga höger men inte köra rakt fram"
+    ],
+    "e": "Rött och gult samtidigt betyder fortfarande stopp, men att signalen snart slår om till grönt.",
+    "i": "traffic-light",
+    "s": "Rött och gult"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En trafiksignal visar blinkande gult sken. Vad betyder det?",
+    "o": [
+      "Kör fram med särskild försiktighet",
+      "Stopp, signalen slår strax om till fast rött",
+      "Du har alltid företräde",
+      "Signalen gäller bara gående"
+    ],
+    "e": "Blinkande gult är en varning. Väjningsregler från vägmärken eller högerregeln gäller i korsningen.",
+    "i": "traffic-light",
+    "s": "Blinkande gult"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Signalen för ditt körfält visar en grön pil åt vänster. Vad betyder det?",
+    "o": [
+      "Du får köra i pilens riktning",
+      "Du måste vänta tills huvudsignalen blir grön",
+      "Du får köra i alla riktningar",
+      "Du ska stanna och släppa fram all trafik"
+    ],
+    "e": "En grön pil ger dig klartecken att köra i den riktning som pilen visar.",
+    "i": "traffic-light",
+    "s": "Grön pil"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Trafiksignalen i korsningen är helt släckt. Vad gäller?",
+    "o": [
+      "Vägmärkena gäller, och finns inga gäller högerregeln",
+      "Den som kör på den större vägen har företräde",
+      "Alla förare ska stanna helt, som vid stopplikt, innan de kör in",
+      "Mötande trafik har alltid företräde"
+    ],
+    "e": "När signalen är släckt gäller vägmärkena. Saknas de gäller de vanliga reglerna, alltså högerregeln.",
+    "i": "traffic-light",
+    "s": "Släckt signal"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En polis vid korsningen ger dig stopptecken, men signalen visar grönt. Vad gör du?",
+    "o": [
+      "Stannar, polisens tecken gäller före signalen",
+      "Kör vidare, eftersom grön signal gäller före polisens tecken",
+      "Kör om korsningen ser fri ut",
+      "Saktar ner men kör vidare"
+    ],
+    "e": "Polisens anvisningar gäller före trafiksignaler, vägmärken och trafikregler.",
+    "i": "police",
+    "s": "Polis mot grönt"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du ska svänga vänster i en korsning med grön signal. En mötande bil kör rakt fram. Vem ska vänta?",
+    "o": [
+      "Du, eftersom du svänger vänster framför mötande",
+      "Den mötande, om du kom först fram till korsningen och blinkade",
+      "Den som har lägst fart",
+      "Ingen, grönt ger båda företräde"
+    ],
+    "e": "Den som svänger vänster ska lämna företräde åt mötande trafik, även när signalen visar grönt.",
+    "i": "intersection",
+    "s": "Vänstersväng, möte"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du ska svänga vänster från en dubbelriktad väg utan körfältslinjer. Var placerar du bilen?",
+    "o": [
+      "Nära vägens mitt",
+      "Nära högra vägkanten",
+      "Mitt i den högra vägbanan",
+      "Ute på mötande sida av vägen"
+    ],
+    "e": "Före en vänstersväng ska du hålla så långt till vänster som möjligt på din sida, alltså nära mitten på en dubbelriktad väg.",
+    "i": "intersection",
+    "s": "Inför vänstersväng"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer till en korsning utan vägmärken och signaler. En bil närmar sig från höger. Vad gäller?",
+    "o": [
+      "Du har väjningsplikt mot bilen från höger",
+      "Bilen från höger har väjningsplikt mot dig",
+      "Den som kom först till korsningen har företräde",
+      "Den som kör på den bredare vägen har företräde"
+    ],
+    "e": "Utan vägmärken eller signaler gäller högerregeln: du ska lämna företräde åt trafik från höger.",
+    "i": "intersection",
+    "s": "Omärkt korsning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Det är kö efter korsningen och du skulle bli stående mitt i den. Vad gör du?",
+    "o": [
+      "Väntar före korsningen tills det finns plats",
+      "Kör in, eftersom du har grön signal och därmed företräde",
+      "Kör in om du har företräde",
+      "Kör in och slår på varningsblinkers"
+    ],
+    "e": "Du får inte köra in i en korsning om du riskerar att bli stående där och hindra annan trafik.",
+    "i": "intersection",
+    "s": "Kö efter korsning"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kör på helljus i mörker och en bil kommer emot dig. När bländar du av?",
+    "o": [
+      "I god tid, innan ditt ljus bländar den mötande",
+      "När den mötande är cirka 20 meter bort",
+      "Först när den mötande bländar av",
+      "När ni är precis jämsides"
+    ],
+    "e": "Du ska byta till halvljus i god tid så att den mötande inte bländas.",
+    "i": "headlight",
+    "s": "Avbländning"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du blir bländad av en mötande bil. Var riktar du blicken?",
+    "o": [
+      "Mot högra vägkanten",
+      "Rakt mot den mötandes strålkastare",
+      "Mot vänstra vägkanten",
+      "Ner mot instrumentpanelen"
+    ],
+    "e": "Genom att titta mot högra vägkanten bländas du mindre och kan fortfarande hålla kursen.",
+    "i": "night",
+    "s": "Bländad, blicken"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "När kan du slå på helljuset igen efter ett möte i mörker?",
+    "o": [
+      "När du har passerat det mötande fordonet",
+      "När den mötande är 50 meter bort",
+      "När den mötande tänder sitt helljus",
+      "Medan ni fortfarande närmar er varandra"
+    ],
+    "e": "Helljuset får inte blända den mötande, men när ni har mötts kan du tända det igen för att se längre.",
+    "i": "headlight",
+    "s": "Helljus igen"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kör på helljus och kommer ikapp en bil på en mörk landsväg. Vad gäller?",
+    "o": [
+      "Byt till halvljus så att du inte bländar föraren framför",
+      "Behåll helljuset, så att föraren framför också ser vägen bättre",
+      "Blinka med helljuset för att visa att du finns",
+      "Behåll helljuset om avståndet är över 50 meter"
+    ],
+    "e": "Helljus får inte användas så att det bländar andra, och det gäller även den du kör bakom via speglarna.",
+    "i": "headlight",
+    "s": "Helljus bakom bil"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kör i mörker på halvljus på en landsväg. Vilken fart är rätt?",
+    "o": [
+      "En fart där du kan stanna inom den sträcka du ser",
+      "Hastighetsgränsen, som gäller dygnet runt",
+      "Samma fart som i dagsljus om vägen är torr",
+      "Alltid exakt 10 km/h under gränsen"
+    ],
+    "e": "Farten ska anpassas så att du kan stanna på den sträcka du ser är fri. Halvljuset räcker kortare än man tror.",
+    "i": "night",
+    "s": "Fart på halvljus"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En gående med reflex går längs en mörk väg. Vilket påstående stämmer?",
+    "o": [
+      "Föraren kan upptäcka hen på mycket längre avstånd",
+      "Reflexen hjälper bara när det regnar",
+      "Reflexen syns bara i helljus",
+      "Reflexen gör ingen skillnad i halvljus"
+    ],
+    "e": "Reflexen kastar tillbaka ljuset från strålkastarna, så en gående med reflex syns flera gånger längre bort än utan.",
+    "i": "pedestrian",
+    "s": "Reflex"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du blir bländad och ser nästan inget av vägen framför dig. Vad gör du?",
+    "o": [
+      "Sänker farten och är beredd att stanna",
+      "Tänder helljuset för att se bättre",
+      "Behåller farten och håller kursen efter mittlinjen",
+      "Styr närmare mittlinjen"
+    ],
+    "e": "När du inte ser vägen måste du kunna stanna på kort sträcka, så sänk farten tills synen återhämtat sig.",
+    "i": "night",
+    "s": "Bländad, ser inget"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kör i mörker med starkt upplyst skärm och tänd kupébelysning. Hur påverkar det dig?",
+    "o": [
+      "Du ser sämre ute, eftersom ögonen anpassar sig till ljuset inne",
+      "Du ser bättre ute, eftersom ljuset håller ögonen pigga",
+      "Det påverkar bara passagerarna, inte föraren",
+      "Mötande förare bländas av ljuset från kupén"
+    ],
+    "e": "Ögat anpassar sig efter det starkaste ljuset. Med stark belysning inne i bilen blir mörkerseendet sämre, så dämpa skärmen och släck kupébelysningen.",
+    "i": "night",
+    "s": "Ljus i kupén"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Vilket av djuren måste du anmäla till polisen om du kör på det?",
+    "o": [
+      "Vildsvin",
+      "Skogshare",
+      "Räv",
+      "Grävling"
+    ],
+    "e": "Viltolyckor med bland annat vildsvin, älg, rådjur och hjort ska alltid anmälas till polisen.",
+    "i": "deer",
+    "s": "Anmäla vilt"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "När på dygnet är risken för viltolyckor störst?",
+    "o": [
+      "I gryning och skymning",
+      "Mitt på dagen",
+      "Mitt i natten, när trafiken är som lägst",
+      "Strax efter lunch"
+    ],
+    "e": "Många vilda djur rör sig mest i gryning och skymning, då sikten också är sämre.",
+    "i": "deer",
+    "s": "Viltrisk, tid"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Ett rådjur springer över vägen framför dig. Vad bör du räkna med?",
+    "o": [
+      "Att fler djur kan komma efter",
+      "Att faran är över när djuret har passerat",
+      "Att djuret stannar kvar i vägkanten",
+      "Att djuret aldrig vänder tillbaka"
+    ],
+    "e": "Vilt går ofta i grupp. Sänk farten och var beredd på fler djur.",
+    "i": "deer",
+    "s": "Rådjur över vägen"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Viltstängslet längs vägen tar slut. Vad bör du tänka på?",
+    "o": [
+      "Vilt kan gå ut på vägen just där stängslet slutar",
+      "Djuren kan inte ta sig upp på vägen där",
+      "Viltstängsel betyder att det inte finns något vilt i området",
+      "Du kan öka farten efter stängslet"
+    ],
+    "e": "Djur som följer stängslet kan gå ut på vägen just där det tar slut.",
+    "i": "deer",
+    "s": "Slut på viltstängsel"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Bilen får motorstopp på en mörk landsväg. Vad är lämpligt att göra?",
+    "o": [
+      "Slå på varningsblinkers och ställa ut varningstriangel",
+      "Tända helljuset så att trafiken bakom ser bilen på långt håll",
+      "Sitta kvar i bilen med släckta lyktor och vänta på hjälp",
+      "Gå därifrån och hämta hjälp utan att varna andra"
+    ],
+    "e": "Andra trafikanter måste varnas i tid. Ta också på reflexväst så att du syns när du går ut på vägen.",
+    "i": "warning-triangle",
+    "s": "Motorstopp i mörker"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Om du fördubblar farten, hur påverkas bromssträckan?",
+    "o": [
+      "Den blir ungefär fyra gånger så lång",
+      "Den blir dubbelt så lång",
+      "Den blir ungefär dubbelt så lång som tidigare",
+      "Den påverkas inte"
+    ],
+    "e": "Bromssträckan ökar med kvadraten på hastigheten: dubbla farten ger ungefär fyra gånger så lång bromssträcka.",
+    "i": "brake",
+    "s": "Dubbel fart"
+  },
+  {
+    "c": "Människan",
+    "q": "Du blir sömnig under en lång körning. Vad är bäst att göra?",
+    "o": [
+      "Stanna på ett säkert ställe och sova en kort stund",
+      "Öppna fönstret och fortsätta köra med frisk luft i kupén",
+      "Dricka kaffe och köra vidare tills du är framme",
+      "Höja volymen på musiken"
+    ],
+    "e": "Bara sömn hjälper mot trötthet. Frisk luft, musik och kaffe ger bara en kort effekt.",
+    "i": "tired",
+    "s": "Sömnig"
+  },
+  {
+    "c": "Människan",
+    "q": "Vilket är ett tydligt tecken på trötthet under körning?",
+    "o": [
+      "Du minns inte de senaste kilometrarna",
+      "Du ser skarpare än vanligt",
+      "Du håller farten mycket jämnt",
+      "Du blir mer uppmärksam på vägmärken och skyltar"
+    ],
+    "e": "Minnesluckor, svårt att hålla fart och kurs och tunga ögonlock är varningstecken på trötthet.",
+    "i": "tired",
+    "s": "Tecken på trötthet"
+  },
+  {
+    "c": "Människan",
+    "q": "Vad är mikrosömn?",
+    "o": [
+      "Några sekunders sömn som föraren ofta inte märker",
+      "En kort tupplur på cirka 15 minuter i en rastficka",
+      "Att man blinkar ofta och länge när man börjar bli trött",
+      "Sömn som bara drabbar den som har druckit alkohol"
+    ],
+    "e": "Vid mikrosömn somnar man några sekunder utan att märka det. I 90 km/h färdas bilen då 25 meter per sekund utan förare.",
+    "i": "tired",
+    "s": "Mikrosömn"
+  },
+  {
+    "c": "Människan",
+    "q": "Hur påverkas synfältet när farten ökar?",
+    "o": [
+      "Det blir smalare",
+      "Det blir bredare",
+      "Det påverkas inte",
+      "Det blir bredare men suddigare"
+    ],
+    "e": "I hög fart fokuserar blicken längre fram och du uppfattar mindre av det som händer vid sidorna.",
+    "i": "speed",
+    "s": "Synfält och fart"
+  },
+  {
+    "c": "Människan",
+    "q": "Ditt körkort har villkor om synkorrigering. Vad gäller?",
+    "o": [
+      "Glasögon eller linser krävs varje gång du kör",
+      "Glasögon eller linser krävs bara när det är mörkt ute",
+      "Glasögon eller linser krävs bara vid körning på motorväg",
+      "Du väljer själv om du vill använda glasögon eller linser"
+    ],
+    "e": "Ett villkor om synkorrigering på körkortet gäller all körning.",
+    "i": "license",
+    "s": "Synkorrigering"
+  },
+  {
+    "c": "Människan",
+    "q": "Din reaktionstid är 1 sekund och du kör i 90 km/h. Hur långt hinner bilen innan du börjar bromsa?",
+    "o": [
+      "Cirka 25 meter",
+      "Cirka 9 meter",
+      "Cirka 50 meter",
+      "Cirka 90 meter, lika många som km/h"
+    ],
+    "e": "90 km/h är 25 meter per sekund, så bilen rullar cirka 25 meter under en sekunds reaktionstid.",
+    "i": "speed",
+    "s": "Reaktionssträcka"
+  },
+  {
+    "c": "Människan",
+    "q": "Vilket påstående stämmer om äldre förare i mörker?",
+    "o": [
+      "De behöver mer ljus och återhämtar sig långsammare efter bländning",
+      "De ser bättre i mörker eftersom de har mer erfarenhet av körning",
+      "Mörkerseendet är detsamma i alla åldrar",
+      "De blir mindre känsliga för bländning när ögat åldras"
+    ],
+    "e": "Med stigande ålder släpper ögat in mindre ljus och återhämtningen efter bländning tar längre tid.",
+    "i": "night",
+    "s": "Äldre i mörker"
+  },
+  {
+    "c": "Människan",
+    "q": "Varför behöver du flytta blicken ofta när du kör?",
+    "o": [
+      "Det skarpa synfältet är litet, resten ser du oskarpt",
+      "Ögonen tröttnar och slutar fokusera om de fäster på en punkt",
+      "Det perifera seendet är lika skarpt som det centrala",
+      "Lagen kräver att du byter fokus var femte sekund"
+    ],
+    "e": "Bara en liten del av synfältet ser skarpt. Det perifera seendet uppfattar rörelser men inte detaljer.",
+    "i": "mirror",
+    "s": "Blickflytt"
+  },
+  {
+    "c": "Fordon",
+    "q": "När ska en ny personbil kontrollbesiktas första gången?",
+    "o": [
+      "Senast tre år efter att den togs i trafik",
+      "Senast ett år efter att den togs i trafik",
+      "Senast två år efter att den togs i trafik",
+      "Senast fem år efter att den togs i trafik första gången"
+    ],
+    "e": "Regeln är 3-2-1: första besiktningen senast efter tre år, nästa två år senare och sedan varje år.",
+    "i": "inspection",
+    "s": "Första besiktning"
+  },
+  {
+    "c": "Fordon",
+    "q": "Bilen får körförbud vid kontrollbesiktningen. Vad får du göra med den?",
+    "o": [
+      "Köra den till och från reparation och besiktning",
+      "Köra som vanligt i en månad innan förbudet börjar gälla",
+      "Köra den kortare sträckor om varningsblinkers är på",
+      "Köra den inom din egen kommun"
+    ],
+    "e": "Vid körförbud får bilen bara köras till och från reparation och besiktning.",
+    "i": "inspection",
+    "s": "Körförbud"
+  },
+  {
+    "c": "Fordon",
+    "q": "Bilen har inte kontrollbesiktats inom sin besiktningsperiod. Vad händer?",
+    "o": [
+      "Den får körförbud",
+      "Den avregistreras",
+      "Ägaren får en varning men kan köra som vanligt",
+      "Trafikförsäkringen upphör automatiskt"
+    ],
+    "e": "Om bilen inte besiktas i tid får den automatiskt körförbud.",
+    "i": "inspection",
+    "s": "Missad besiktning"
+  },
+  {
+    "c": "Fordon",
+    "q": "Vilket av följande kan leda till att bilen får körförbud?",
+    "o": [
+      "Obetald fordonsskatt",
+      "En obetald parkeringsbot",
+      "Sommardäck i juni",
+      "En smutsig kaross"
+    ],
+    "e": "Om fordonsskatten inte betalas får bilen körförbud.",
+    "i": "car",
+    "s": "Orsak till körförbud"
+  },
+  {
+    "c": "Fordon",
+    "q": "Vilket ljus ska vara tänt när du kör i dagsljus?",
+    "o": [
+      "Halvljus eller varselljus",
+      "Inget ljus behövs i dagsljus",
+      "Främre dimljus",
+      "Parkeringsljus"
+    ],
+    "e": "I Sverige ska bilen alltid köras med halvljus eller varselljus tänt, även på dagen.",
+    "i": "headlight",
+    "s": "Ljus i dagsljus"
+  },
+  {
+    "c": "Fordon",
+    "q": "Det är mörkt men klart väder. Får du ha bakre dimljuset tänt?",
+    "o": [
+      "Nej, bara när sikten är nedsatt, till exempel av dimma",
+      "Ja, det gör att bilen syns bättre bakifrån i mörker",
+      "Ja, när du kör utanför tättbebyggt område",
+      "Ja, om den som kör bakom ligger för nära din bil"
+    ],
+    "e": "Bakre dimljus är mycket starkt och bländar. Det får bara användas vid nedsatt sikt på grund av dimma, snöfall eller kraftigt regn.",
+    "i": "fog",
+    "s": "Bakre dimljus"
+  },
+  {
+    "c": "Fordon",
+    "q": "Ena halvljuslampan har gått sönder. Varför är det farligt i mörker?",
+    "o": [
+      "Mötande kan tro att bilen är en motorcykel",
+      "Bilen syns inte alls bakifrån",
+      "Den andra lampan bländar mötande mer än vanligt",
+      "Bromsljusen slutar fungera"
+    ],
+    "e": "Med bara en lampa kan mötande missbedöma bilens bredd och placering. Byt lampan så snart som möjligt.",
+    "i": "headlight",
+    "s": "Trasigt halvljus"
+  },
+  {
+    "c": "Fordon",
+    "q": "Strålkastarna är smutsiga av vägsalt. Vad blir följden?",
+    "o": [
+      "Du ser kortare och kan blända mötande mer",
+      "Ljuset räcker längre eftersom det sprids mer åt sidorna",
+      "Det påverkar bara helljuset",
+      "Ingen skillnad så länge lamporna lyser"
+    ],
+    "e": "Smuts minskar ljuset framåt och sprider det åt sidorna, vilket kan blända mötande.",
+    "i": "headlight",
+    "s": "Smutsiga lampor"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du väntar flera minuter på en passagerare. Vad är bäst för miljön?",
+    "o": [
+      "Stänga av motorn",
+      "Låta motorn gå på tomgång",
+      "Låta motorn gå så att kupén håller värmen",
+      "Låta motorn gå, eftersom en omstart drar mer än tomgång"
+    ],
+    "e": "Tomgång ger utsläpp utan att bilen kommer någonstans. Många kommuner har dessutom regler mot tomgångskörning.",
+    "i": "engine",
+    "s": "Tomgång"
+  },
+  {
+    "c": "Miljö",
+    "q": "Det är en kall vintermorgon. Hur blir motorn varm på bästa sätt för miljön?",
+    "o": [
+      "Kör iväg lugnt direkt efter start",
+      "Låt motorn gå på tomgång i tio minuter",
+      "Varva motorn några gånger innan du kör",
+      "Kör med högt varvtal de första kilometrarna"
+    ],
+    "e": "Motorn blir varm snabbare när du kör lugnt. Tomgång ger onödiga utsläpp, och en motorvärmare minskar dem ännu mer.",
+    "i": "engine",
+    "s": "Kall motor"
+  },
+  {
+    "c": "Miljö",
+    "q": "Hur påverkar för lågt däcktryck bränsleförbrukningen?",
+    "o": [
+      "Den ökar, eftersom rullmotståndet ökar",
+      "Den minskar, eftersom däcket greppar bättre",
+      "Den påverkas inte",
+      "Den minskar vid högre fart"
+    ],
+    "e": "Ett mjukt däck deformeras mer och ger högre rullmotstånd, vilket ökar förbrukningen och slitaget.",
+    "i": "tire",
+    "s": "Däcktryck och bränsle"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du närmar dig ett rödljus. Vilket sätt att sakta in drar minst bränsle?",
+    "o": [
+      "Släppa gasen tidigt och rulla med växeln i",
+      "Lägga i friläge och rulla med motorn på tomgång",
+      "Hålla farten och bromsa hårt strax före stopplinjen",
+      "Växla ner en växel i taget och gasa lite mellan varje"
+    ],
+    "e": "När bilen rullar med växeln i stänger en modern motor av bränsletillförseln. I friläge går motorn på tomgång och drar bränsle.",
+    "i": "fuel",
+    "s": "Sakta in mot rött"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du har en tom takbox kvar på taket efter semestern. Vad bör du göra?",
+    "o": [
+      "Ta av den, den ökar luftmotståndet även när den är tom",
+      "Ha den kvar, en tom box påverkar inte förbrukningen",
+      "Ha den kvar, den gör bilen mer strömlinjeformad",
+      "Ta av den bara inför besiktningen"
+    ],
+    "e": "En takbox ökar luftmotståndet även när den är tom, särskilt i hög fart.",
+    "i": "load",
+    "s": "Tom takbox"
+  },
+  {
+    "c": "Miljö",
+    "q": "Varför ökar bränsleförbrukningen kraftigt vid hög fart?",
+    "o": [
+      "Luftmotståndet ökar kraftigt med farten",
+      "Motorn arbetar på lägre varvtal",
+      "Rullmotståndet blir större än luftmotståndet i hög fart",
+      "Bilen blir tyngre i hög fart"
+    ],
+    "e": "Luftmotståndet ökar med kvadraten på hastigheten, så några km/h lägre fart sparar mycket bränsle.",
+    "i": "speed",
+    "s": "Hög fart och bränsle"
+  }
+]
