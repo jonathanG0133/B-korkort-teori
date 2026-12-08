@@ -1,0 +1,912 @@
+[
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för järnvägskorsning med bommar",
+      "Varning för järnvägskorsning utan bommar",
+      "Varning för spårväg som korsar gatan",
+      "Varning för öppningsbar bro"
+    ],
+    "e": "Märket med en grind/bom varnar för plankorsning med järnväg där det finns bommar. Korsning utan bommar har ett märke med ett ånglok.",
+    "i": "sign-varning-jarnvag",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för älg",
+      "Varning för rådjur",
+      "Viltstängsel upphör",
+      "Varning för tamdjur på vägen"
+    ],
+    "e": "Märket med en älg varnar för att älg ofta korsar vägen på sträckan. Rådjur och hjort har ett eget märke.",
+    "i": "sign-varning-alg",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för farlig kurva",
+      "Varning för flera farliga kurvor",
+      "Påbjuden körriktning åt sidan",
+      "Varning för att vägen smalnar av"
+    ],
+    "e": "Märket varnar för en enstaka kurva som kan vara svår att se eller ta i den fart du har. Flera kurvor i följd har ett annat märke.",
+    "i": "sign-varning-kurva",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för vägkorsning",
+      "Varning för cirkulationsplats",
+      "Varning för järnvägskorsning utan bommar",
+      "Varning för korsande cykelbana"
+    ],
+    "e": "Märket varnar för en korsning längre fram. Var beredd på korsande trafik och på att lämna företräde.",
+    "i": "sign-varning-korsning",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för vägarbete",
+      "Varning för stenras",
+      "Varning för ojämn väg",
+      "Varning för slirig väg"
+    ],
+    "e": "Märket med en person som gräver varnar för vägarbete. Där kan det finnas arbetare, maskiner och ändrade körfält.",
+    "i": "sign-varning-vagarbete",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Varning för annan fara, ofta förklarad på en tilläggstavla",
+      "Slut på alla förbud som gällt tidigare",
+      "Upplysning om en olycksplats längre fram",
+      "Påbud att stanna vid nästa korsning"
+    ],
+    "e": "Utropstecknet betyder varning för annan fara än de som har egna märken. En tilläggstavla talar ofta om vilken fara det gäller.",
+    "i": "sign-varning",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du ser märket utanför tättbebyggt område. Hur långt före faran sitter det normalt?",
+    "o": [
+      "150–250 meter",
+      "10–30 meter",
+      "500–700 meter",
+      "1 000–1 500 meter"
+    ],
+    "e": "Utanför tättbebyggt område sitter varningsmärken normalt 150–250 m före faran. Gäller ett annat avstånd anges det på en tilläggstavla.",
+    "i": "sign-varning",
+    "s": "Avstånd till fara"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Hur ser ett svenskt varningsmärke ut?",
+    "o": [
+      "Triangel med spetsen uppåt, röd kant och gul botten",
+      "Rund skylt med röd kant och gul botten",
+      "Fyrkantig skylt med blå botten och vit symbol",
+      "Triangel med spetsen nedåt, bred röd kant och gul botten"
+    ],
+    "e": "Varningsmärken är trianglar med spetsen uppåt, röd kant och gul botten. Väjningspliktsmärket har spetsen nedåt.",
+    "i": "sign-varning",
+    "s": "Varningsmärkets form"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid märket?",
+    "o": [
+      "Sänk farten och var beredd på arbetare, maskiner och ändrade körfält",
+      "Hastigheten är automatiskt begränsad till 30 km/h hela sträckan",
+      "Du har alltid företräde framför arbetsfordon som kör ut",
+      "Märket gäller bara när arbetare syns på vägen"
+    ],
+    "e": "Märket varnar för vägarbete. Hastighetsgräns där anges med egna märken, men du ska alltid anpassa farten efter riskerna.",
+    "i": "sign-varning-vagarbete",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du kör i skymningen och passerar märket. Vad är klokast?",
+    "o": [
+      "Sänka farten och spana efter djur längs vägkanterna",
+      "Hålla farten men köra närmare mittlinjen för att få större avstånd till diket",
+      "Blända av till halvljus så att djur vid vägen inte bländas",
+      "Öka avståndet till bilen framför men behålla farten"
+    ],
+    "e": "Älgen rör sig mest i gryning och skymning. Lägre fart och spaning längs vägkanterna ger dig tid att bromsa.",
+    "i": "sign-varning-alg",
+    "s": "Märke i skymning"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder en varningslinje, långa streck med korta mellanrum, mitt på vägen?",
+    "o": [
+      "Den varnar för fara, till exempel skymd sikt eller att en spärrlinje börjar",
+      "Den får aldrig korsas eller grenslas",
+      "Den visar att vägen är en huvudled",
+      "Den markerar att omkörning är påbjuden"
+    ],
+    "e": "Varningslinjen talar om att det finns en fara framåt. Du får korsa den, men bara om det är säkert.",
+    "i": "road-markings",
+    "s": "Varningslinje"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid märket?",
+    "o": [
+      "Du ska stanna och sedan lämna företräde till trafiken på korsande väg",
+      "Du ska sakta in men behöver inte stanna om vägen är fri",
+      "Du har företräde framför trafiken från höger",
+      "Du får bara svänga höger i korsningen"
+    ],
+    "e": "Stoppmärket betyder stopplikt: stanna helt vid stopplinjen eller före korsningen och lämna sedan företräde.",
+    "i": "sign-stopp",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du närmar dig en järnvägskorsning. De röda ljusen börjar blinka och bommarna börjar fällas ned. Vad gör du?",
+    "o": [
+      "Stannar före korsningen och väntar tills bommarna gått upp",
+      "Kör över om du hinner passera innan bommarna är helt nedfällda",
+      "Kör över om du inte ser något tåg åt något av hållen",
+      "Saktar in och kör över om bommarna bara fällts till hälften och inget tåg syns"
+    ],
+    "e": "Blinkande rött ljus och bommar som fälls betyder att du ska stanna. Tåget kan komma fort och kan inte väja.",
+    "i": "train",
+    "s": "Bommar fälls ned"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer till en järnvägskorsning utan bommar och utan ljussignaler. Vad gäller?",
+    "o": [
+      "Du måste själv försäkra dig om att inget tåg kommer",
+      "Tåget måste sakta in och lämna dig företräde",
+      "Högerregeln gäller mellan bilen och tåget eftersom korsningen saknar signaler",
+      "Du får köra över utan att titta om det är fri sikt"
+    ],
+    "e": "Tåget har alltid företräde. Sakta in, titta åt båda hållen och kör bara över när du är säker.",
+    "i": "train",
+    "s": "Utan bommar"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Det står en kö på andra sidan järnvägskorsningen. Får du köra ut på spåren?",
+    "o": [
+      "Bara om bilen får plats helt på andra sidan spåren",
+      "Ja, om bommarna är uppe får du stå kvar på spåret tills kön rör sig",
+      "Ja, om du slår på varningsblinkers",
+      "Nej, du måste alltid vända och välja en annan väg"
+    ],
+    "e": "Du får inte köra in i en plankorsning om du inte kan ta dig över utan att stanna. Bilen får aldrig bli stående på spåret.",
+    "i": "train",
+    "s": "Kö efter spåren"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Bilen får motorstopp mitt på en järnvägskorsning. Vad gör du först?",
+    "o": [
+      "Ser till att alla kommer ut och bort från spåret",
+      "Försöker starta motorn igen några gånger innan ni lämnar bilen",
+      "Sätter ut varningstriangeln på spåret",
+      "Ringer bärgning och väntar i bilen"
+    ],
+    "e": "Livet går före bilen. Få ut alla och gå bort från spåret, larma sedan 112 eller numret på skylten vid korsningen.",
+    "i": "train",
+    "s": "Stopp på spåren"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vid ett vägarbete visar en trafikvakt med en stoppskylt att du ska stanna. Vad gäller?",
+    "o": [
+      "Du måste följa trafikvaktens anvisning",
+      "Du får fortsätta om vägen framför ser fri ut och ingen arbetar",
+      "Bara polisens tecken är bindande",
+      "Anvisningen gäller bara tunga fordon"
+    ],
+    "e": "Den som har rätt att reglera trafiken vid ett vägarbete ska följas. Anvisningen gäller före vägmärken och vanliga regler.",
+    "i": "sign-varning-vagarbete",
+    "s": "Trafikvakt"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vid ett vägarbete finns både vita och gula linjer på vägen. Vilka gäller?",
+    "o": [
+      "De gula linjerna",
+      "De vita linjerna",
+      "De linjer som ligger närmast vägkanten",
+      "Inga, eftersom linjerna motsäger varandra"
+    ],
+    "e": "Gula linjer används för tillfälliga markeringar, till exempel vid vägarbete, och gäller före de vita.",
+    "i": "road-markings",
+    "s": "Vita och gula linjer"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En arbetsmaskin med gula blinkande ljus står på vägrenen framför dig. Vad gör du?",
+    "o": [
+      "Sänker farten och är beredd på att den eller personal rör sig ut i vägen",
+      "Kör förbi nära mittlinjen utan att sänka farten",
+      "Kör förbi i samma fart eftersom den står still",
+      "Stannar och väntar tills ljusen slocknar"
+    ],
+    "e": "Gult blinkande ljus är en varning. Sakta in, håll avstånd och var beredd på det oväntade.",
+    "i": "tractor",
+    "s": "Arbetsmaskin"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du är inblandad i en trafikolycka. Vad är du skyldig att göra?",
+    "o": [
+      "Stanna, hjälpa skadade och lämna namn och adress till de andra inblandade",
+      "Stanna bara om någon har blivit skadad",
+      "Köra vidare och kontakta försäkringsbolaget inom en vecka",
+      "Stanna bara om det var du som orsakade olyckan"
+    ],
+    "e": "Alla inblandade ska stanna, hjälpa skadade efter förmåga och lämna sina uppgifter, oavsett vems felet var.",
+    "i": "warning-triangle",
+    "s": "Trafikolycka"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du backar in i en parkerad bil och ägaren finns inte på plats. Vad gör du?",
+    "o": [
+      "Ser till att ägaren eller polisen får dina uppgifter",
+      "Kör därifrån om skadan ser liten ut",
+      "Tar en bild på skadan som bevis och kör sedan vidare utan att meddela någon",
+      "Väntar tio minuter och kör sedan vidare"
+    ],
+    "e": "Är den drabbade inte på plats ska du se till att ägaren eller polisen får veta vem du är. Annars kan det räknas som smitning.",
+    "i": "parking",
+    "s": "Påkörd parkerad bil"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör på ett rådjur som blir liggande på vägen. Vad gäller?",
+    "o": [
+      "Du ska markera platsen och anmäla olyckan till polisen",
+      "Du ska bara anmäla olyckan till polisen om bilen har fått skador",
+      "Du ska ta med djuret och lämna det hos en jägare",
+      "Du behöver inte göra något om djuret är dött"
+    ],
+    "e": "Viltolycka med bland annat rådjur, älg, hjort och vildsvin ska markeras på platsen och anmälas till polisen, till exempel via 112.",
+    "i": "deer",
+    "s": "Rådjur på vägen"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör på ett vildsvin som springer in i skogen. Måste du anmäla olyckan?",
+    "o": [
+      "Ja, markera platsen och anmäl till polisen även om djuret sprang iväg",
+      "Nej, eftersom djuret verkade oskadat",
+      "Nej, bara om bilen inte går att köra",
+      "Ja, men bara till ditt försäkringsbolag"
+    ],
+    "e": "Ett skadat djur kan lida länge. Markeringen och anmälan gör att en eftersöksjägare kan hitta djuret.",
+    "i": "deer",
+    "s": "Vildsvin"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En polis i korsningen sträcker upp en arm rakt upp. Vad betyder det?",
+    "o": [
+      "Stopp för alla trafikanter som närmar sig polisen",
+      "Fri väg för alla trafikanter",
+      "Stopp bara för trafiken som kommer mot polisens framsida, övriga får köra",
+      "Du ska öka farten och lämna korsningen"
+    ],
+    "e": "Uppsträckt arm betyder stopp för alla som närmar sig polisen.",
+    "i": "police",
+    "s": "Polisens arm upp"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En polis står med båda armarna utsträckta åt sidorna och du kommer mot polisens framsida. Vad gäller?",
+    "o": [
+      "Du ska stanna",
+      "Du får köra rakt fram",
+      "Du får svänga höger men inte vänster",
+      "Du ska följa trafiksignalen"
+    ],
+    "e": "Utsträckta armar betyder stopp för trafik som kommer från polisens fram- eller baksida. Trafik i armarnas riktning får köra.",
+    "i": "police",
+    "s": "Polisens armar ut"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En polis dirigerar trafiken i en korsning där trafiksignalerna fungerar. Vad ska du följa?",
+    "o": [
+      "Polisens tecken",
+      "Trafiksignalerna",
+      "Vägmärkena",
+      "Högerregeln"
+    ],
+    "e": "Polisens tecken gäller före trafiksignaler, vägmärken och vanliga trafikregler.",
+    "i": "police",
+    "s": "Polis och signal"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En polisbil bakom dig ger tecken med blåljus att du ska stanna. Vad gör du?",
+    "o": [
+      "Stannar så snart det går på en säker plats",
+      "Kör vidare till nästa avfart eller parkering innan du stannar",
+      "Stannar direkt mitt i körfältet",
+      "Saktar in och låter polisbilen köra om"
+    ],
+    "e": "Du är skyldig att stanna när polisen ger tecken. Välj en plats där du inte skapar fara för andra.",
+    "i": "police",
+    "s": "Polisbil bakom"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du styr en bil som bogseras med lina och motorn är avstängd. Vad ska du räkna med?",
+    "o": [
+      "Att ratten och bromsen blir tyngre eftersom servon inte fungerar",
+      "Att bromsen blir lättare eftersom bilen rullar fritt bakom den dragande bilen",
+      "Att du inte behöver bromsa alls",
+      "Att styrningen fungerar precis som vanligt"
+    ],
+    "e": "Utan motor fungerar inte broms- och styrservo. Du måste trycka och vrida betydligt hårdare.",
+    "i": "car",
+    "s": "Bogseras"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Hur ska föraren i den bogserade bilen hantera bogserlinan?",
+    "o": [
+      "Hålla linan spänd genom att bromsa försiktigt",
+      "Låta linan hänga slak så att den inte går av vid ryck",
+      "Inte bromsa alls under bogseringen",
+      "Bromsa hårt varje gång linan sträcks"
+    ],
+    "e": "En slak lina ger ryck som kan få den att gå av. Mjuk bromsning håller den spänd och körningen jämn.",
+    "i": "car",
+    "s": "Bogserlina"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer till en korsning utan vägmärken och utan trafiksignaler. Vem har företräde?",
+    "o": [
+      "Den som kommer från höger",
+      "Den som kommer från vänster",
+      "Den som kör fortast",
+      "Den som kör på den bredaste vägen"
+    ],
+    "e": "Utan märken eller signaler gäller högerregeln: du ska lämna företräde åt fordon som kommer från höger.",
+    "i": "intersection",
+    "s": "Omärkt korsning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Får du stanna eller parkera bilen i en tunnel?",
+    "o": [
+      "Nej, bara om trafiken eller en nödsituation tvingar dig",
+      "Ja, om du slår på varningsblinkers och stannar högst en minut",
+      "Ja, om tunneln har två körfält i varje riktning",
+      "Nej, men korttidsparkering i en ficka är alltid tillåten"
+    ],
+    "e": "I en tunnel får du inte stanna eller parkera, utom när trafiken eller en nödsituation tvingar dig att stanna.",
+    "i": "car",
+    "s": "Stanna i tunnel"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör och polisen stoppar dig för kontroll. Vad gäller för körkortet?",
+    "o": [
+      "Du ska ha det med dig och visa upp det när polisen ber om det",
+      "Du kan visa det inom en vecka på närmaste polisstation utan påföljd",
+      "Det räcker att du kan uppge ditt personnummer för polisen",
+      "Du behöver bara ha det med dig under prövotiden"
+    ],
+    "e": "Föraren ska ha körkortet med sig under körning och visa upp det på uppmaning av polis. Har du glömt det kan du få penningböter.",
+    "i": "police",
+    "s": "Körkort vid kontroll"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vilket påstående stämmer om mobiltelefon under körning?",
+    "o": [
+      "Du får inte hålla telefonen i handen medan du kör",
+      "Du får hålla telefonen i handen om du kör långsammare än 30 km/h i stadstrafik",
+      "Du får skriva meddelanden om du håller telefonen nära ratten",
+      "Det är bara förbjudet att ringa, inte att läsa"
+    ],
+    "e": "Det är förbjudet att hålla mobilen i handen under körning. Även handsfree ska användas så att körningen inte påverkas.",
+    "i": "phone",
+    "s": "Mobiltelefon"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör utanför tättbebyggt område där inga hastighetsmärken finns. Vilken hastighet gäller som högst?",
+    "o": [
+      "70 km/h",
+      "50 km/h",
+      "80 km/h",
+      "100 km/h"
+    ],
+    "e": "Bashastigheten är 70 km/h utanför tättbebyggt område och 50 km/h inom.",
+    "i": "speed",
+    "s": "Fart utanför tätort"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Vad står L i L-ABC för?",
+    "o": [
+      "Livsfarligt läge",
+      "Lugna den skadade",
+      "Larma 112",
+      "Lägg i stabilt sidoläge"
+    ],
+    "e": "L-ABC: Livsfarligt läge, Andning, Blödning, Chock. Först ser du till att ingen är kvar i ett livsfarligt läge.",
+    "i": "first-aid",
+    "s": "L-ABC"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kommer först fram till en olycka på en landsväg. Vad gör du först?",
+    "o": [
+      "Stannar säkert, slår på varningsblinkers och varnar andra trafikanter",
+      "Springer direkt fram till bilarna utan att stanna din egen bil ordentligt",
+      "Fotograferar olycksplatsen för polisen",
+      "Flyttar alla skadade till din egen bil"
+    ],
+    "e": "Skydda först platsen så att det inte blir fler olyckor. Därefter larmar du och hjälper de skadade.",
+    "i": "warning-triangle",
+    "s": "Först vid olycka"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En skadad person är medvetslös men andas normalt. Vad gör du?",
+    "o": [
+      "Lägger personen i stabilt sidoläge",
+      "Lägger personen på rygg med benen högt",
+      "Sätter personen upp mot en bil",
+      "Ger personen något att dricka"
+    ],
+    "e": "Stabilt sidoläge håller luftvägarna fria så att personen inte kvävs av tungan eller av kräkning.",
+    "i": "first-aid",
+    "s": "Medvetslös"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En person blöder kraftigt från armen. Vad gör du?",
+    "o": [
+      "Trycker direkt mot såret och håller armen högt",
+      "Tvättar först såret med vatten och lägger sedan ett löst förband",
+      "Lägger personen på rygg med armen längs sidan",
+      "Ger personen något att dricka"
+    ],
+    "e": "Direkt tryck och högläge minskar blödningen. Lägg ett tryckförband om du har.",
+    "i": "first-aid",
+    "s": "Kraftig blödning"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En skadad är blek, kallsvettig och har snabb puls. Hur hjälper du hen?",
+    "o": [
+      "Lägger ned personen, håller hen varm och lugnar",
+      "Ger personen kaffe eller vatten",
+      "Låter personen gå omkring för att hålla igång cirkulationen",
+      "Sätter personen upp så hen ser bättre"
+    ],
+    "e": "Det är tecken på chock. Lägg ned personen, håll hen varm och lugna. Ge inget att äta eller dricka.",
+    "i": "first-aid",
+    "s": "Blek och kallsvettig"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "När ska du flytta en skadad person ur en bil?",
+    "o": [
+      "När personen är i livsfarligt läge, till exempel om bilen brinner",
+      "Alltid, så fort du kommer fram",
+      "Aldrig, det får bara ambulanspersonal göra",
+      "Bara om personen själv ber om det"
+    ],
+    "e": "Flytta bara en skadad om hen är i livsfarligt läge. Annars kan du förvärra skadorna.",
+    "i": "first-aid",
+    "s": "Flytta skadad"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du har stannat efter en olycka på en landsväg. Var placerar du varningstriangeln?",
+    "o": [
+      "En bra bit bakom bilen så att andra hinner se den och sakta in",
+      "Direkt bakom bilen så att den syns tillsammans med bilen",
+      "Framför bilen i färdriktningen",
+      "På bilens tak där den syns bäst"
+    ],
+    "e": "Trafiken bakifrån behöver tid att sakta in. Ju högre hastighet på vägen, desto längre bak ska triangeln stå.",
+    "i": "warning-triangle",
+    "s": "Varningstriangel"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Bilen får motorstopp på en mörk landsväg och står kvar på vägen. Vad gör du?",
+    "o": [
+      "Slår på varningsblinkers, tar på reflexväst och sätter ut triangeln",
+      "Släcker alla lampor för att spara batteriet och väntar i bilen på hjälp",
+      "Väntar i bilen tills någon stannar",
+      "Ställer dig bakom bilen och vinkar åt trafiken"
+    ],
+    "e": "Bilen och du själv ska synas. Reflexväst skyddar dig när du går ut på vägen.",
+    "i": "warning-triangle",
+    "s": "Motorstopp i mörker"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Det börjar ryka under motorhuven medan du kör. Vad gör du?",
+    "o": [
+      "Stannar, stänger av motorn och får ut alla från bilen",
+      "Kör vidare till närmaste verkstad",
+      "Öppnar motorhuven helt för att se var det brinner",
+      "Stannar men låter motorn gå så att kylfläkten kan kyla ned motorrummet"
+    ],
+    "e": "Stäng av motorn så att bränsletillförseln upphör, få ut alla och larma 112.",
+    "i": "engine",
+    "s": "Rök under huven"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Varför ska du inte öppna motorhuven helt om det brinner i motorrummet?",
+    "o": [
+      "Mer syre kommer in och branden kan flamma upp",
+      "Motorhuven kan låsa sig i öppet läge",
+      "Brandsläckaren fungerar bara när huven är stängd",
+      "Motorn kan starta av sig själv"
+    ],
+    "e": "Syre gör branden kraftigare. Öppna högst en liten springa och spruta in släckmedlet där.",
+    "i": "engine",
+    "s": "Brand i motorn"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du står i kö i en tunnel och det brinner längre fram. Vad gör du?",
+    "o": [
+      "Stänger av motorn, lämnar nyckeln i bilen och går till närmaste nödutgång",
+      "Stannar kvar i bilen med fönstren stängda och ventilationen avstängd tills hjälp kommer",
+      "Vänder bilen och kör tillbaka mot infarten",
+      "Kör närmare för att se vad som har hänt"
+    ],
+    "e": "Röken sprider sig snabbt. Gå bort från branden till en nödutgång och lämna bilen olåst med nyckeln kvar.",
+    "i": "fog",
+    "s": "Brand i tunnel"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Varför ska du lämna bilnyckeln kvar om du måste överge bilen i en tunnel?",
+    "o": [
+      "Så att räddningstjänsten kan flytta bilen",
+      "Så att bilen inte blir stöldbegärlig",
+      "Så att larmet inte går",
+      "Så att bilens fläkt kan fortsätta ventilera kupén och tunneln"
+    ],
+    "e": "Räddningstjänsten kan behöva flytta bilar för att komma fram till branden.",
+    "i": "emergency",
+    "s": "Nyckel i tunneln"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Ett barn som är 125 cm långt ska åka i framsätet där krockkudden är aktiverad. Är det tillåtet?",
+    "o": [
+      "Nej, barn under 140 cm får inte sitta framför en aktiverad krockkudde",
+      "Ja, om barnet har bälte på sig",
+      "Ja, om stolen skjuts långt bak",
+      "Nej, barn får aldrig sitta i framsätet"
+    ],
+    "e": "Krockkudden kan skada ett kort barn allvarligt. Barn under 140 cm får inte sitta framför en aktiverad krockkudde.",
+    "i": "child-seat",
+    "s": "Barn i framsätet"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En person vid en olycka svarar inte och andas inte normalt. Vad gör du?",
+    "o": [
+      "Larmar 112 och börjar med hjärt-lungräddning",
+      "Lägger personen i stabilt sidoläge och väntar",
+      "Ger personen vatten",
+      "Väntar tills ambulansen kommer innan du gör något"
+    ],
+    "e": "Andas personen inte normalt behöver hen hjärt-lungräddning direkt. Varje minut utan hjälp minskar chansen att överleva.",
+    "i": "first-aid",
+    "s": "Andas inte"
+  },
+  {
+    "c": "Människan",
+    "q": "Vilken grupp förare har störst risk att råka ut för en olycka per körd kilometer?",
+    "o": [
+      "Unga, nyblivna förare",
+      "Förare mellan 40 och 50 år",
+      "Yrkesförare med lång erfarenhet",
+      "Förare som kör mycket på motorväg"
+    ],
+    "e": "Unga och oerfarna förare har högst olycksrisk. Risken minskar med åren när erfarenheten växer.",
+    "i": "license",
+    "s": "Riskgrupp"
+  },
+  {
+    "c": "Människan",
+    "q": "Vad är en vanlig orsak till att unga förare råkar ut för fler olyckor?",
+    "o": [
+      "De överskattar sin förmåga och upptäcker risker sent",
+      "De har sämre syn och längre reaktionstid än äldre förare",
+      "De kör för långsamt på landsväg",
+      "De har sämre bilar än andra"
+    ],
+    "e": "Bristande erfarenhet gör att risker upptäcks sent, och många tror att de kör bättre än de gör.",
+    "i": "license",
+    "s": "Unga förare"
+  },
+  {
+    "c": "Människan",
+    "q": "Vilket påstående stämmer om äldre förare?",
+    "o": [
+      "Förmågan att snabbt uppfatta många saker samtidigt minskar ofta med åren",
+      "Reaktionsförmågan blir oftast bättre med åren tack vare lång erfarenhet av trafiken",
+      "Synen i mörker påverkas inte av åldern",
+      "Äldre förare behöver aldrig förnya sitt körkort"
+    ],
+    "e": "Syn, rörlighet och snabbhet kan försämras med åldern. Många äldre kompenserar genom att köra lugnare och undvika svåra lägen.",
+    "i": "tired",
+    "s": "Äldre förare"
+  },
+  {
+    "c": "Människan",
+    "q": "Ditt körkort återkallas under prövotiden. Vad gäller när spärrtiden är slut?",
+    "o": [
+      "Du måste ha nytt körkortstillstånd och göra om hela förarprovet",
+      "Du får tillbaka körkortet automatiskt",
+      "Du behöver bara göra om kunskapsprovet, eftersom du redan klarat körprovet en gång",
+      "Du behöver bara betala en avgift"
+    ],
+    "e": "Återkallas körkortet under de två årens prövotid måste du ta om hela förarprovet.",
+    "i": "license",
+    "s": "Efter spärrtiden"
+  },
+  {
+    "c": "Människan",
+    "q": "Vad kan hända om du kör bil trots att ditt körkort är återkallat?",
+    "o": [
+      "Du kan dömas för olovlig körning till böter eller fängelse",
+      "Du får en skriftlig varning första gången och böter andra gången",
+      "Bara bilen beslagtas, men du döms inte för något brott",
+      "Du får en avgift men inget som påverkar ett nytt körkort"
+    ],
+    "e": "Att köra utan giltigt körkort är olovlig körning. Straffet är böter eller fängelse, och det kan påverka när du får ett nytt körkort.",
+    "i": "license",
+    "s": "Kört utan körkort"
+  },
+  {
+    "c": "Människan",
+    "q": "Från vilken alkoholhalt i blodet räknas rattfylleri som grovt?",
+    "o": [
+      "1,0 promille",
+      "0,5 promille",
+      "0,8 promille",
+      "1,5 promille"
+    ],
+    "e": "Vid 1,0 promille eller mer räknas det som grovt rattfylleri, som kan ge fängelse. Det kan också bli grovt om körningen är särskilt farlig.",
+    "i": "alcohol",
+    "s": "Grovt rattfylleri"
+  },
+  {
+    "c": "Människan",
+    "q": "En förare som varit inblandad i en olycka kör iväg utan att stanna. Vad kallas brottet?",
+    "o": [
+      "Smitning från trafikolycksplats",
+      "Vårdslöshet i trafik",
+      "Olovlig körning",
+      "Framkallande av fara för annan"
+    ],
+    "e": "Den som är inblandad i en olycka och inte stannar gör sig skyldig till smitning. Det kan leda till att körkortet återkallas.",
+    "i": "police",
+    "s": "Smita från olycka"
+  },
+  {
+    "c": "Människan",
+    "q": "Vilket av följande kan leda till att körkortet återkallas?",
+    "o": [
+      "Att köra 40 km/h över hastighetsgränsen",
+      "Att glömma körkortet hemma",
+      "Att få en parkeringsbot",
+      "Att köra med smutsiga registreringsskyltar"
+    ],
+    "e": "Grova hastighetsöverträdelser leder normalt till återkallelse. Att glömma körkortet ger bara böter.",
+    "i": "speed",
+    "s": "Återkallat körkort"
+  },
+  {
+    "c": "Fordon",
+    "q": "Oljetryckslampan börjar lysa medan du kör. Vad gör du?",
+    "o": [
+      "Stannar så snart det är säkert och stänger av motorn",
+      "Kör vidare och fyller på motorolja vid nästa planerade tankning",
+      "Ökar varvtalet så att oljetrycket stiger",
+      "Bryr dig inte om det, lampan blinkar ofta i onödan"
+    ],
+    "e": "Lågt oljetryck kan förstöra motorn på kort tid. Stanna och kontrollera oljenivån.",
+    "i": "engine",
+    "s": "Oljetryckslampa"
+  },
+  {
+    "c": "Fordon",
+    "q": "Hur får du ett rättvisande värde när du kontrollerar motoroljan?",
+    "o": [
+      "Bilen står på plan mark och motorn har varit avstängd en stund",
+      "Motorn är igång och bilen står i en uppförsbacke",
+      "Direkt efter att du har stängt av en varm motor i en nedförsbacke",
+      "Medan motorn går på tomgång"
+    ],
+    "e": "Oljan behöver rinna ned i oljetråget och bilen måste stå plant för att stickan ska visa rätt.",
+    "i": "engine",
+    "s": "Kolla motorolja"
+  },
+  {
+    "c": "Fordon",
+    "q": "Varför ska du inte öppna locket till kylsystemet när motorn är varm?",
+    "o": [
+      "Kylvätskan står under tryck och kan spruta ut och bränna dig",
+      "Motorn kan stanna om luft kommer in",
+      "Kylvätskan blir förstörd av syret i luften",
+      "Locket går inte att stänga igen förrän motorn svalnat"
+    ],
+    "e": "Varm kylvätska står under tryck. Vänta tills motorn svalnat innan du kontrollerar nivån.",
+    "i": "engine",
+    "s": "Kylarlock"
+  },
+  {
+    "c": "Fordon",
+    "q": "Det är minusgrader ute. Vilken spolarvätska ska du använda?",
+    "o": [
+      "Spolarvätska med frysskydd",
+      "Rent vatten",
+      "Vatten med lite diskmedel",
+      "Sommarspolarvätska utan frysskydd"
+    ],
+    "e": "Vatten fryser i behållaren och på rutan. Spolarvätska med frysskydd behövs för fri sikt på vintern.",
+    "i": "snow",
+    "s": "Spolarvätska"
+  },
+  {
+    "c": "Fordon",
+    "q": "Du ska ge starthjälp. Var kopplar du den svarta kabeln på bilen med det urladdade batteriet?",
+    "o": [
+      "Till en jordpunkt på motorn eller karossen en bit från batteriet",
+      "Till batteriets pluspol",
+      "Till kylarens metallrör",
+      "Till batteriets minuspol innan den röda kabeln kopplas"
+    ],
+    "e": "Koppla först plus till plus. Den svarta kabeln ansluts till jord en bit från batteriet, eftersom en gnista vid batteriet kan antända gas.",
+    "i": "battery",
+    "s": "Starthjälp"
+  },
+  {
+    "c": "Fordon",
+    "q": "Vad ersätter trafikförsäkringen?",
+    "o": [
+      "Personskador på alla inblandade och skador på andras egendom",
+      "Alla skador på din egen bil, även de som uppstår när du själv orsakar olyckan",
+      "Bara skador på andra bilar, inte på personer",
+      "Stöld av bilen"
+    ],
+    "e": "Trafikförsäkringen ersätter personskador, även förarens, och skador på annans egendom. Skador på din egen bil kräver vagnskadeförsäkring.",
+    "i": "car",
+    "s": "Trafikförsäkring"
+  },
+  {
+    "c": "Fordon",
+    "q": "Vem är skyldig att se till att en bil i trafik har trafikförsäkring?",
+    "o": [
+      "Bilens ägare",
+      "Den som råkar köra bilen",
+      "Bilprovningen",
+      "Den som sålde bilen"
+    ],
+    "e": "Ägaren ansvarar för trafikförsäkringen. Saknas försäkring tar Trafikförsäkringsföreningen ut en avgift av ägaren.",
+    "i": "license",
+    "s": "Försäkringsansvar"
+  },
+  {
+    "c": "Fordon",
+    "q": "Lampan med en batterisymbol tänds medan du kör. Vad tyder det på?",
+    "o": [
+      "Batteriet laddas inte, till exempel på grund av fel på generatorn",
+      "Batteriet är fulladdat och generatorn har kopplats bort tills vidare",
+      "Batterivätskan behöver fyllas på vid nästa tankning",
+      "Startmotorn har fastnat och går fortfarande"
+    ],
+    "e": "Laddningslampan visar att batteriet inte laddas, ofta på grund av generatorn eller en trasig drivrem. Bilen klarar sig bara en kort stund på batteriet, så kör till en verkstad.",
+    "i": "battery",
+    "s": "Batterilampa"
+  },
+  {
+    "c": "Miljö",
+    "q": "Varför är dubbdäck ett miljöproblem i städer?",
+    "o": [
+      "De sliter upp asfalten till partiklar som är skadliga att andas in",
+      "De ger högre utsläpp av koldioxid än andra däck",
+      "De läcker gummi som förorenar grundvattnet",
+      "De gör att bilen måste köra fortare"
+    ],
+    "e": "Dubbarna river upp små partiklar ur vägbanan. Partiklarna försämrar luften och är skadliga för hälsan.",
+    "i": "tire",
+    "s": "Dubbdäck i stad"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du har själv bytt bilbatteri och motorolja. Vad gör du med det gamla?",
+    "o": [
+      "Lämnar det som farligt avfall på en återvinningscentral",
+      "Sorterar batteriet som metallskrot och oljan som brännbart hushållsavfall",
+      "Ställer det i soprummet, eftersom fastighetsägaren ansvarar för farligt avfall",
+      "Låter en verkstad hämta det, eftersom privatpersoner inte får lämna in det"
+    ],
+    "e": "Bilbatterier och spillolja är farligt avfall. Lämna dem på en återvinningscentral; butiker som säljer bilbatterier tar också emot gamla.",
+    "i": "battery",
+    "s": "Gammalt batteri, olja"
+  },
+  {
+    "c": "Miljö",
+    "q": "På vissa gator i större städer är det förbjudet att köra med dubbdäck. Varför?",
+    "o": [
+      "För att minska halten av partiklar i luften",
+      "För att minska bränsleförbrukningen",
+      "För att gatorna annars blir hala när dubbarna polerar isen",
+      "För att dubbdäck inte klarar låga hastigheter"
+    ],
+    "e": "Där många människor vistas kan halterna av partiklar bli höga. Förbudet minskar slitaget på gatan.",
+    "i": "tire",
+    "s": "Dubbdäcksförbud"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du kör i 100 km/h. Varifrån kommer det mesta av bullret från bilen?",
+    "o": [
+      "Från däcken mot vägbanan",
+      "Från avgasröret",
+      "Från motorn och växellådan",
+      "Från bromsarna"
+    ],
+    "e": "I högre hastighet dominerar däckbullret. Lägre fart minskar bullret.",
+    "i": "tire",
+    "s": "Buller"
+  },
+  {
+    "c": "Miljö",
+    "q": "Vad är en miljözon?",
+    "o": [
+      "Ett område där bara fordon som uppfyller vissa miljökrav får köra",
+      "Ett område där all biltrafik är förbjuden",
+      "En parkering som bara är till för elbilar",
+      "En väg där hastigheten alltid är 30 km/h"
+    ],
+    "e": "I en miljözon bestämmer kommunen vilka fordon som får köra utifrån miljöklass. Det minskar avgaser och partiklar där många vistas.",
+    "i": "leaf",
+    "s": "Miljözon"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du väntar på en passagerare i bilen. Vad gäller för tomgångskörning?",
+    "o": [
+      "Du bör stänga av motorn, och många kommuner förbjuder längre tomgång",
+      "Motorn bör gå så att katalysatorn håller sig varm",
+      "Tomgång ger nästan inga utsläpp och spelar ingen roll",
+      "Tomgång är bara förbjudet för tunga fordon"
+    ],
+    "e": "Tomgång ger onödiga avgaser och buller. Många kommuner har regler som begränsar tomgångskörning.",
+    "i": "leaf",
+    "s": "Tomgång"
+  }
+]

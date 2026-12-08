@@ -1,0 +1,713 @@
+<title>Teoriprov B</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, quiet
+   IDEA a roadside: real Swedish signs on poles, and line drawings of the situation asked about
+   PICTURE the sign or situation tile beside every question; small sign plates on each test card
+   COLOUR white / near-black ground, asphalt ink, sign yellow as the one accent, soft category tints
+   TYPE Public Sans throughout, weight carries hierarchy
+   LAYOUT hub: settings strip then a 3x2 grid of tests; quiz: picture left, question right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#17191c,#e9eaec);--mute:light-dark(#61666d,#9aa0a7);--line:light-dark(#e3e4e6,#2a2c30);--soft:light-dark(#f5f5f4,#1a1b1d);--yel:#f5c400;--ok:light-dark(#1f7a45,#4cc27c);--okbg:light-dark(#e8f4ec,#16291e);--bad:light-dark(#b3261e,#ff7b73);--badbg:light-dark(#fbeceb,#33191a);--pole:light-dark(#b9bcc0,#4a4d52)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+button{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-block:clamp(24px,4vw,48px) 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,4.6vw,40px);line-height:1.05;letter-spacing:-.02em;font-weight:700;margin:0}
+.lede{color:var(--mute);margin:8px 0 0;max-width:52ch}
+.head{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}
+.stat{display:flex;gap:28px}
+.stat div{font-size:14px;color:var(--mute)}
+.stat b{display:block;font-size:24px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.setup{margin-top:28px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 40px;padding-block:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lab{font-size:14px;color:var(--mute);margin:0 0 10px;display:flex;justify-content:space-between;gap:12px}
+.lab b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.count{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.chips,.seg{display:flex;gap:6px;flex-wrap:wrap}
+.chips button,.seg button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:14px;font-variant-numeric:tabular-nums}
+.chips button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button{border-radius:8px;text-align:left;padding:8px 12px}
+.seg small{display:block;opacity:.7;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.test{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;text-align:left;border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg);cursor:pointer;min-height:150px;transition:border-color .15s}
+.test:hover{border-color:var(--ink)}
+.test:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.test .n{font-size:13px;color:var(--mute)}
+.test h3{margin:2px 0 0;font-size:19px;font-weight:600;line-height:1.25}
+.test .plate{grid-row:1/3;grid-column:2;width:62px;display:flex;flex-direction:column;align-items:center}
+.test .plate svg,.test .plate img{width:56px;height:auto}
+.test .plate i{display:block;width:3px;height:16px;background:var(--pole)}
+.test .meta{grid-column:1/3;align-self:end;display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute);padding-top:14px}
+.test .meta{font-size:13px}
+.test .meta b,.ask .hs b{font-weight:500;color:var(--ink)}
+.test .meta b.sc-g,.ask .hs b.sc-g{color:light-dark(#3d7a55,#93c9a6)}
+.test .meta b.sc-y,.ask .hs b.sc-y{color:light-dark(#8a6a1c,#d9c07f)}
+.test .meta b.sc-r,.ask .hs b.sc-r{color:light-dark(#a24d49,#dc9c98)}
+.test.mix{background:var(--soft)}
+.test.mix .bgimg+div{padding-top:20px} /* no kicker line, keep the title level with the others */
+.test{position:relative;overflow:hidden;isolation:isolate}
+.test>*:not(.bgimg){position:relative;z-index:1}
+.bgimg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;opacity:.12;filter:grayscale(1);-webkit-mask-image:linear-gradient(100deg,transparent 15%,#000 75%);mask-image:linear-gradient(100deg,transparent 15%,#000 75%);transition:opacity .2s;pointer-events:none}
+.test:hover .bgimg{opacity:.18}
+.provcard{margin-top:72px;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);background:var(--soft);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.provcard h2{font-size:22px;margin:2px 0 6px;font-weight:600}
+@media(max-width:700px){.provcard{grid-template-columns:minmax(0,1fr)}}
+.provcard .kick{margin:0;font-weight:600;font-size:14px;color:var(--mute)}
+.provcard .pd{margin:4px 0 14px;font-size:13px;color:var(--mute)}
+.provcard .btn{margin-top:6px;padding-inline:26px}
+.pstats{display:flex;gap:16px;font-size:12px;color:var(--mute)}
+.pstats b{display:block;font-size:18px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.spark{position:relative;height:48px;display:flex;align-items:flex-end;gap:4px;margin-top:12px;border-bottom:1px solid var(--line)}
+.spark i{flex:1 1 0;max-width:16px;background:color-mix(in srgb,var(--mute) 45%,transparent);border-radius:2px 2px 0 0}
+.spark i.ok{background:var(--yel)}
+.spark .line{position:absolute;left:0;right:0;border-top:1px dashed var(--mute)}
+.ova{margin-top:32px}
+.ova .grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.ovahead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:end}
+.ovahead h2{font-size:24px;margin:0;font-weight:600}
+.ovahead .lede{margin-top:4px}
+.ask{border:0;border-radius:16px;padding:28px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.ask .exitgo{background:var(--bad);border-color:var(--bad);color:#fff}
+.ask::backdrop{background:rgba(10,12,14,.45)}
+.ask h2{margin:4px 0 6px;font-size:24px;font-weight:600;letter-spacing:-.01em}
+.ask .kick{margin:0;color:var(--mute);font-size:14px;font-weight:600}
+.ask .lede{margin:0 0 18px}
+.ask .hs{margin:0 0 6px;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ask .hs b{color:var(--ink);font-weight:500}
+.ask .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:10px;margin-bottom:16px}
+.ask .num{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:14px 8px;cursor:pointer;font:inherit}
+.ask .num b{font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+.ask .num span{font-size:12px;color:var(--mute)}
+.ask .num:hover,.ask .num:focus-visible{border-color:var(--ink);outline:none}
+.ask .num:focus-visible{box-shadow:0 0 0 3px var(--yel)}
+@media(max-width:760px){.cnt{flex-basis:100%}}
+.test.fel{margin-top:32px;width:100%;min-height:0;background:var(--soft);border-color:var(--line);align-items:center}
+.test.fel:hover:not(:disabled){border-color:var(--ink)}
+.test.fel .go{grid-row:1/3;grid-column:2;display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;white-space:nowrap}
+.test.fel .go i{font-style:normal;transition:transform .15s}
+.test.fel:hover .go i{transform:translateX(4px)}
+.test.fel:active:not(:disabled){transform:scale(.995)}
+.test.fel:disabled{cursor:default;opacity:.45;background:none;border:1px dashed var(--line)}
+.test.fel:disabled .plate{filter:grayscale(1)}
+.link{border:0;background:none;padding:6px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
+.note{font-size:13px;color:var(--mute);margin-top:28px;max-width:70ch}
+/* quiz */
+.qtop{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.qtop .t{font-weight:600}
+.qtop .r{display:flex;gap:18px;align-items:center;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.qtop .exit{min-height:48px;padding:12px 26px;font-size:16px;color:var(--ink);margin-left:6px}
+.qtop .r b{color:var(--ink);font-weight:600}
+.qtop .tt{display:flex;flex-direction:column;gap:4px}
+.qtop .qn{font-size:17px;color:var(--mute);font-variant-numeric:tabular-nums}
+.qtop .qn b{color:var(--ink);font-weight:600}
+.low{color:var(--bad)!important}
+.prog{height:4px;background:var(--line);border-radius:2px;margin:14px 0 24px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.qgrid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.qgrid>div:last-child{max-width:680px}
+@media(max-width:1180px){.qgrid{grid-template-columns:minmax(0,220px) minmax(0,1fr)}}
+.pic{border-radius:14px;aspect-ratio:1/1.05;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.pic .ill{width:46%;height:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pic .sign{width:58%;height:auto;filter:drop-shadow(0 1px 1px rgba(0,0,0,.18))}
+.pic .post{width:6px;flex:0 0 22%;background:var(--pole);margin-top:-2px}
+/* category label: a frosted full-width strip along the bottom of the picture */
+.pic .cap{position:absolute;left:0;right:0;bottom:0;padding:9px 15px 10px;font-size:13px;font-weight:600;letter-spacing:.03em;line-height:1.2;color:#fff;background:rgba(14,15,17,.42);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);text-shadow:0 1px 2px rgba(0,0,0,.35);pointer-events:none}
+.pic.photo{display:block;overflow:hidden}
+.pic.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.86)}
+.th img{display:block;max-width:82%;max-height:82%}
+.th.photo{overflow:hidden}
+.th.photo img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.credits{margin-top:10px;font-size:13px;color:var(--mute)}
+.credits summary{cursor:pointer}
+.credits ul{margin:8px 0 0;padding-left:18px;columns:2 280px;column-gap:32px}
+.credits li{break-inside:avoid;margin-bottom:4px;overflow-wrap:anywhere}
+.credits a{color:inherit}
+.c-Vägmärken{background:light-dark(#eef0f2,#1d2024);color:light-dark(#3a4048,#b9c0c8)}
+.c-Trafikregler{background:light-dark(#e6eef9,#16202d);color:light-dark(#1f4f8f,#8db6ec)}
+.c-Säkerhet{background:light-dark(#fbe9e6,#2d1918);color:light-dark(#a4372a,#f0998d)}
+.c-Människan{background:light-dark(#efe9f7,#221b2c);color:light-dark(#5b3f8c,#c3aaf0)}
+.c-Fordon{background:light-dark(#f3ede3,#262019);color:light-dark(#6e5532,#d9bd92)}
+.c-Miljö{background:light-dark(#e7f3ea,#16261b);color:light-dark(#2b6a3d,#8fd3a2)}
+.q{font-size:clamp(22px,2.4vw,28px);line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0 0 28px;max-width:30ch}
+.cat{font-size:13px;color:var(--mute);margin:0 0 6px}
+.opts{display:grid;gap:12px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-height:60px;cursor:pointer;line-height:1.4}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt .k{flex:none;width:24px;height:24px;border-radius:6px;background:var(--soft);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--mute)}
+.opt.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt.sel .k{background:color-mix(in srgb,var(--ink) 18%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 30%,var(--bg));color:var(--ink)} /* same grey as an answered badge in the list */
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.no .k{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.ex{margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--soft);font-size:15px}
+.ex b{display:block}
+.nav{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:28px}
+.btn{min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:disabled{opacity:.35;cursor:default}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:28px}
+.dots button{width:22px;height:22px;border:0;border-radius:5px;background:var(--line);cursor:pointer;padding:0;font-size:10px;color:var(--mute)}
+.dots button.a{background:color-mix(in srgb,var(--ink) 55%,var(--bg));color:var(--bg)}
+.dots button.ok{background:var(--ok);color:#fff}
+.dots button.no{background:var(--bad);color:#fff}
+.dots button.cur{outline:2px solid var(--yel);outline-offset:1px}
+body.wide .wrap{max-width:1360px}
+.pcol{display:flex;flex-direction:column;gap:14px}
+.pnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.pnav .btn{min-height:48px;font-size:15px;white-space:nowrap}
+.pnav .btn.p{background:color-mix(in srgb,var(--ink) 66%,var(--bg));border-color:transparent}
+.pnav .btn.p:hover:not(:disabled){background:color-mix(in srgb,var(--ink) 80%,var(--bg))}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(32px,4vw,56px);align-items:start;margin-top:8px}
+.qlist{position:sticky;top:16px;border-left:1px solid var(--line);padding-left:20px}
+.ql-h{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:0 0 8px;font-variant-numeric:tabular-nums}
+.qlist ol{list-style:none;margin:0;padding:0;max-height:calc(100vh - 140px);overflow-y:auto;display:flex;flex-direction:column;gap:2px;position:relative}
+.qlist li button{width:100%;display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 8px;align-items:center;text-align:left;border:0;background:none;border-radius:8px;padding:6px 8px;cursor:pointer;font-size:13px;line-height:1.3}
+.qlist li button:hover{background:var(--soft)}
+.qlist .no{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;border:1px solid var(--line);font-size:11px;font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums}
+.qlist .skip .no{position:relative}
+.qlist .skip .no::after{content:"";position:absolute;top:-3px;right:-3px;width:7px;height:7px;border-radius:50%;background:light-dark(#d9a21b,#c99a2e);box-shadow:0 0 0 2px var(--bg)}
+.qlist .tx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
+.qlist .a .no{background:color-mix(in srgb,var(--ink) 18%,var(--bg));border-color:color-mix(in srgb,var(--ink) 30%,var(--bg));color:var(--ink)}
+.qlist .a .tx{color:var(--ink)}
+.qlist .cur{background:var(--soft)}
+.qlist .cur .no{background:var(--yel);border:1px solid var(--yel);color:#111}
+.qlist .cur .tx{color:var(--ink)}
+.finbox{margin-top:24px;padding:16px 18px;border-radius:12px;border:1px dashed var(--mute);background:var(--soft)}
+.finbox.ready{border:1px solid var(--ink)}
+.finbox p{margin:0;font-size:15px}
+.qlist .finbox{margin-top:18px;padding:14px}
+.qlist:has(.finbox) ol{max-height:calc(100vh - 330px)}
+.qlist .finbox p{font-size:14px}
+.qlist .finbox.ready{border:0;background:none;padding:0;border-radius:10px}
+.fhead{display:flex;gap:10px;align-items:flex-start}
+.fhead b{display:block;font-weight:600}
+.fhead small{display:block;margin-top:2px;color:var(--mute);font-size:13px}
+.fck{width:20px;height:20px;flex:none;margin-top:1px;fill:none;stroke:var(--ok);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.qlist .finbox .finbtn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;background:var(--yel);border-color:var(--yel);color:#151515;font-weight:700}
+.finbtn:hover{filter:brightness(1.07)}
+.finbtn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.finbtn .lbl{display:inline-block}
+.finbtn .arr{width:16px;height:16px;transition:transform .2s}
+.finbtn:hover .arr{transform:translateX(4px)}
+.finbtn .done{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;stroke-width:2.4;stroke-dasharray:17;stroke-dashoffset:17;opacity:0}
+.finbtn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%);transform:translateX(-120%);pointer-events:none}
+.finbtn.sending .lbl,.finbtn.sending .arr{opacity:0;transform:translateY(-8px);transition:opacity .15s,transform .2s}
+.finbtn.sending .done{opacity:1;animation:draw .32s .14s ease-out forwards}
+.finbtn.sending::after{animation:shine .6s ease-out}
+.finbtn.sending{animation:press .45s cubic-bezier(.2,.7,.2,1)}
+.finbox.sending{animation:glow .65s ease-out}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes shine{to{transform:translateX(120%)}}
+@keyframes press{0%{transform:scale(1)}30%{transform:scale(.95)}65%{transform:scale(1.02)}100%{transform:scale(1)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--yel) 50%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
+.qlist .finbox .nav{flex-direction:column;align-items:stretch;gap:8px}
+.qlist .finbox .nav .btn{width:100%}
+@media(max-width:900px){.qwrap{grid-template-columns:minmax(0,1fr)}.qlist{position:static;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:16px}.qlist ol{flex-direction:row;flex-wrap:wrap;max-height:none;gap:4px}.qlist li button{display:block;padding:0;width:auto}.qlist .tx{display:none}.qlist .no{width:32px;height:32px}.qlist .cur{box-shadow:none;background:none}.qlist .cur .no{outline:2px solid var(--yel);outline-offset:1px}}
+/* page backdrop: the forest photo, fixed and faint so it never competes with the text */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url('img/bg/forest.jpg') center 70%/cover no-repeat;opacity:.045;filter:saturate(.7)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]) body::before{opacity:.065}}
+:root[data-theme=light] body::before{opacity:.065}
+/* a plain band behind the content column, fading out at the sides, so the photo only shows in the margins */
+.wrap{position:relative}
+/* a plain band that follows the content: fades out at the sides and below the last element, so the photo shows around it */
+.wrap::before{content:"";position:absolute;top:0;bottom:-90px;left:50%;z-index:-1;pointer-events:none;width:min(100vw,1240px);transform:translateX(-50%);background:var(--bg);opacity:.94;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent),linear-gradient(180deg,#000 calc(100% - 60px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent),linear-gradient(180deg,#000 calc(100% - 60px),transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+body.wide .wrap::before{width:min(100vw,1680px)}
+/* background music: one button top left; hovering it (or the slider) shows the volume slider under it */
+.music-wrap{position:fixed;top:16px;left:16px;z-index:20;display:inline-flex}
+.music-pop{position:absolute;top:100%;left:0;z-index:30;width:200px;margin-top:6px;box-sizing:border-box;display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--bg);color:var(--mute);box-shadow:0 12px 40px rgba(0,0,0,.3);animation:mpop .15s ease-out}
+.music-pop[hidden]{display:none}
+/* the gap between button and slider still counts as hovering */
+.music-pop::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
+.music-pop svg{width:15px;height:15px;flex:none}
+.music-pop input{flex:1;min-width:0;padding:0;border:0;background:none;accent-color:var(--yel);cursor:pointer}
+@keyframes mpop{from{opacity:0;margin-top:2px}to{opacity:1;margin-top:6px}}
+@media(max-width:760px){.wrap{padding-top:68px}}
+.music{display:inline-grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid color-mix(in srgb,var(--line) 55%,transparent);border-radius:8px;background:var(--bg);color:var(--mute);cursor:pointer;font:inherit;font-size:14px;transition:color .2s,border-color .2s,background .2s}
+.music svg{width:18px;height:18px;overflow:visible}
+.music .slash{opacity:.55;transition:opacity .25s,stroke-dashoffset .3s;stroke-dasharray:21;stroke-dashoffset:0}
+.music.on{color:var(--ink);border-color:var(--line)}
+.music.on .slash{opacity:0;stroke-dashoffset:21}
+.music.on svg{animation:bob 1.7s ease-in-out infinite}
+.music:hover{color:var(--ink);border-color:var(--line)}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-1.5px) rotate(-5deg)}}
+/* motion */
+body{transition:background-color .3s,color .3s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes dlg{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.enter>*{animation:rise .38s cubic-bezier(.2,.7,.2,1) both}
+.enter>*:nth-child(2){animation-delay:.05s}.enter>*:nth-child(3){animation-delay:.1s}.enter>*:nth-child(4){animation-delay:.15s}.enter>*:nth-child(5){animation-delay:.2s}
+.enter .grid>*{animation:rise .38s cubic-bezier(.2,.7,.2,1) both}
+.enter .grid>*:nth-child(2){animation-delay:.1s}.enter .grid>*:nth-child(3){animation-delay:.14s}.enter .grid>*:nth-child(4){animation-delay:.18s}.enter .grid>*:nth-child(5){animation-delay:.22s}.enter .grid>*:nth-child(6){animation-delay:.26s}
+.slide.fwd{animation:inR .28s cubic-bezier(.2,.7,.2,1) both}
+.slide.back{animation:inL .28s cubic-bezier(.2,.7,.2,1) both}
+.opt{transition:border-color .15s,background-color .15s,transform .1s}
+.opt:active{transform:scale(.99)}
+.opt.pop .k{animation:pop .28s ease-out}
+.btn{transition:background-color .15s,border-color .15s,color .15s,transform .1s,opacity .2s}
+.btn:active:not(:disabled){transform:scale(.97)}
+.seg button,.chips button{transition:background-color .2s,color .2s,border-color .2s}
+.ask[open]{animation:dlg .22s cubic-bezier(.2,.7,.2,1)}
+.ask[open]::backdrop{animation:fade .22s ease-out}
+.finbox.ready{animation:rise .3s ease-out}
+.bgimg{transition:opacity .3s,filter .35s}
+.test:hover .bgimg{filter:grayscale(0)}
+@media(prefers-reduced-motion:reduce){.enter>*,.enter .grid>*,.slide,.opt.pop .k,.ask[open],.ask[open]::backdrop,.finbox.ready,.music.on svg,.music-pop{animation:none!important}}
+/* result */
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px;margin-top:20px}
+.big{font-size:clamp(64px,10vw,96px);font-weight:700;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.big span{font-size:.4em;color:var(--mute);font-weight:500;letter-spacing:0}
+.verdict{display:inline-flex;gap:8px;align-items:center;font-weight:600;margin:14px 0 4px}
+.verdict i{width:10px;height:10px;border-radius:50%;background:var(--ok)}
+.verdict.fail i{background:var(--bad)}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em;gap:12px;align-items:center;font-size:15px}
+.track{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;background:light-dark(#3d9a63,#5fbf86);border-radius:4px}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.wl{margin-top:36px;display:grid;gap:8px}
+.wl h2{font-size:18px;margin:0 0 6px}
+.rclist{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.rc.wrong{border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
+.rc{border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:20px 28px;align-items:start}
+.rc .pic{aspect-ratio:1/1.05}
+.rch{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rch .cat{margin:0}
+.rch .un{color:var(--bad);font-weight:600}
+.rc h3{margin:4px 0 14px;font-size:18px;font-weight:600;line-height:1.35}
+.rc .opt{cursor:default;align-items:center}
+.rc .opt .k svg{width:15px;height:15px}
+.rc .opt em{margin-left:auto;font-style:normal;font-size:12px;font-weight:600;white-space:nowrap}
+.rc .opt.ok em{color:var(--ok)}.rc .opt.no em{color:var(--bad)}
+@media(max-width:700px){.rc{grid-template-columns:minmax(0,1fr)}.rc .pic{aspect-ratio:auto;height:150px;flex-direction:column}.rc .pic .ill{width:auto;height:80px}.rc .pic .sign{width:auto;height:96px}.rc .pic .post{flex:0 0 22px}}
+.res-badge{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.res-badge.ok{background:var(--ok)}.res-badge.no{background:var(--bad)}
+.res-badge svg{width:16px;height:16px}
+.rc .why{margin:12px 0 0;font-size:14px;color:var(--mute)}
+.seg button:disabled{opacity:.4;cursor:default}
+.wi{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;border-top:1px solid var(--line);padding-top:12px}
+.wi .th{width:48px;height:48px;border-radius:10px;display:grid;place-items:center}
+.wi .th svg{width:30px;height:30px}
+.wi .th .ill{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.wi p{margin:2px 0;font-size:15px}
+.wi .q2{font-weight:600}
+.wi .you{color:var(--bad)}
+.wi .ans{color:var(--ok)}
+.wi .why{color:var(--mute);font-size:14px}
+.loading{color:var(--mute);padding:40px 0}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.setup{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.qgrid{grid-template-columns:minmax(0,1fr)}.pic{aspect-ratio:auto;height:170px;flex-direction:column}.pic .ill{width:auto;height:96px}.pic .sign{width:auto;height:110px}.pic .post{flex:0 0 26px}.res{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}.test{min-height:0}.stat{gap:20px}}
+@media(prefers-reduced-motion:reduce){.prog i,.test{transition:none}}
+</style>
+
+<div class="wrap" id="app"><p class="loading">Laddar frågor…</p></div>
+
+<script>
+{
+/* ---------- signs (100x100, triangles 100x92) ---------- */
+const R='#d0202e',Y='#ffcc00',B='#1f5fae',K='#111',W='#fff';
+const ring=(fill,inner='')=>`<svg class="sign" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="${W}"/><circle cx="50" cy="50" r="40" fill="${fill}" stroke="${R}" stroke-width="10"/>${inner}</svg>`;
+const blueSq=inner=>`<svg class="sign" viewBox="0 0 100 100"><rect x="2" y="2" width="96" height="96" rx="8" fill="${W}"/><rect x="7" y="7" width="86" height="86" rx="5" fill="${B}"/>${inner}</svg>`;
+const blueC=inner=>`<svg class="sign" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="${W}"/><circle cx="50" cy="50" r="44" fill="${B}"/>${inner}</svg>`;
+const warn=inner=>`<svg class="sign" viewBox="0 0 100 92"><path d="M50 6 94 86H6Z" fill="${W}" stroke="${R}" stroke-width="10" stroke-linejoin="round"/><path d="M50 25 78 76H22Z" fill="${Y}"/>${inner}</svg>`;
+const carRear=(x,c)=>`<g transform="translate(${x} 38)"><rect x="0" y="6" width="22" height="13" rx="3" fill="${c}"/><path d="M3 6 6 0h10l3 6Z" fill="${c}"/><rect x="1" y="19" width="5" height="5" fill="${c}"/><rect x="16" y="19" width="5" height="5" fill="${c}"/></g>`;
+const arrow=`<path d="M50 26A24 24 0 0 1 70.8 38" fill="none" stroke="${W}" stroke-width="8"/><path d="M75.5 46 64.5 41 76.5 34Z" fill="${W}"/>`;
+const SIGN={
+ vajning:`<svg class="sign" viewBox="0 0 100 92"><path d="M6 6H94L50 86Z" fill="${W}" stroke="${R}" stroke-width="10" stroke-linejoin="round"/><path d="M24 16H76L50 64Z" fill="${Y}"/></svg>`,
+ stopp:`<svg class="sign" viewBox="0 0 100 100"><path d="M30 2H70L98 30V70L70 98H30L2 70V30Z" fill="${W}"/><path d="M31 6H69L94 31V69L69 94H31L6 69V31Z" fill="${R}"/><text x="50" y="60" text-anchor="middle" font-family="Public Sans,Arial,sans-serif" font-weight="700" font-size="27" fill="${W}">STOP</text></svg>`,
+ huvudled:`<svg class="sign" viewBox="0 0 100 100"><rect x="16" y="16" width="68" height="68" transform="rotate(45 50 50)" fill="${W}" stroke="#999" stroke-width="1"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)" fill="${Y}"/></svg>`,
+ 'slut-huvudled':`<svg class="sign" viewBox="0 0 100 100"><defs><clipPath id="sh"><rect x="16" y="16" width="68" height="68" transform="rotate(45 50 50)"/></clipPath></defs><rect x="16" y="16" width="68" height="68" transform="rotate(45 50 50)" fill="${W}" stroke="#999" stroke-width="1"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)" fill="${Y}"/><g clip-path="url(#sh)" stroke="${K}" stroke-width="5"><path d="M18 98 98 18M8 90 90 8M30 110 110 30"/></g></svg>`,
+ 'infart-forbjuden':`<svg class="sign" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="${W}"/><circle cx="50" cy="50" r="44" fill="${R}"/><rect x="18" y="42" width="64" height="16" fill="${W}"/></svg>`,
+ 'fordonstrafik-forbjuden':ring(Y),
+ 'parkering-forbjuden':ring(B,`<path d="M26 26 74 74" stroke="${R}" stroke-width="9"/>`),
+ 'stopp-forbjuden':ring(B,`<path d="M26 26 74 74M74 26 26 74" stroke="${R}" stroke-width="9"/>`),
+ 'omkorning-forbjuden':ring(Y,carRear(24,R)+carRear(54,K)),
+ motorvag:blueSq(`<rect x="18" y="26" width="64" height="9" fill="${W}"/><path d="M34 84 45 42M66 84 55 42" stroke="${W}" stroke-width="7"/><path d="M50 50v6M50 64v8M50 78v6" stroke="${W}" stroke-width="3"/>`),
+ motortrafikled:blueSq(`<g fill="${W}"><path d="M18 62V52l10-3 9-11h24l10 11 11 3v10Z"/></g><circle cx="33" cy="63" r="7" fill="${W}" stroke="${B}" stroke-width="3"/><circle cx="67" cy="63" r="7" fill="${W}" stroke="${B}" stroke-width="3"/>`),
+ cirkulation:blueC(`<g transform="translate(100 0) scale(-1 1)"><g>${arrow}</g><g transform="rotate(120 50 50)">${arrow}</g><g transform="rotate(240 50 50)">${arrow}</g></g>`),
+ parkering:blueSq(`<text x="50" y="74" text-anchor="middle" font-family="Public Sans,Arial,sans-serif" font-weight="700" font-size="64" fill="${W}">P</text>`),
+ overgangsstalle:blueSq(`<path d="M50 16 86 82H14Z" fill="${W}"/><g fill="${K}"><circle cx="53" cy="38" r="5"/><path d="M50 45h7l3 13 6 5-3 3-7-6-2 8 4 12h-5l-4-11-5 11h-5l7-16 1-10-5 5h-5Z"/></g><g fill="${K}"><rect x="22" y="76" width="7" height="4"/><rect x="34" y="76" width="7" height="4"/><rect x="59" y="76" width="7" height="4"/><rect x="71" y="76" width="7" height="4"/></g>`),
+ enkelriktat:`<svg class="sign" viewBox="0 0 70 100"><rect x="2" y="2" width="66" height="96" rx="6" fill="${W}"/><rect x="6" y="6" width="58" height="88" rx="4" fill="${B}"/><path d="M35 16 54 40H43V84H27V40H16Z" fill="${W}"/></svg>`,
+ 'pabud-hoger':blueC(`<path d="M22 44H58V32L80 50 58 68V56H22Z" fill="${W}"/>`),
+ cykelbana:blueC(`<g fill="none" stroke="${W}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="31" cy="60" r="12"/><circle cx="69" cy="60" r="12"/><path d="M31 60 41 42h20l8 18M41 42l11 18H31M52 60l9-18M37 35h8M58 42l-2-7h7"/></g>`),
+ varning:warn(`<rect x="46" y="38" width="8" height="22" rx="2" fill="${K}"/><circle cx="50" cy="68" r="4.5" fill="${K}"/>`),
+ 'varning-alg':warn(`<g fill="${K}"><path d="M33 52c2-6 14-7 22-5l7-6 6 1-2 5 3 3-2 3-6-1-3 4c0 4-1 7-3 8l1 8h-3l-1-8h-10l-2 8h-3l1-9c-4-2-5-6-5-11Z"/><path d="M58 40l-3-6 4 2 1-5 2 6 3-4v6Z"/></g>`),
+ 'varning-korsning':warn(`<path d="M46 34h8v12h12v8H54v18h-8V54H34v-8h12Z" fill="${K}"/>`),
+ 'varning-kurva':warn(`<path d="M42 74V58c0-8 14-10 14-18v-4" fill="none" stroke="${K}" stroke-width="7"/><path d="M48 38 56 28 64 38Z" fill="${K}"/>`),
+ 'varning-jarnvag':warn(`<g fill="${K}"><rect x="30" y="50" width="40" height="5"/><rect x="30" y="62" width="40" height="5"/><rect x="33" y="44" width="5" height="30"/><rect x="47" y="44" width="5" height="30"/><rect x="61" y="44" width="5" height="30"/></g>`),
+ 'varning-vagarbete':warn(`<g fill="${K}"><circle cx="45" cy="40" r="4"/><path d="M42 46h6l3 12 8 2-1 3-9-1-2 6 3 8h-4l-3-7-4 7h-4l5-11Z"/><path d="M56 62l10-8 2 2-9 9ZM52 76l20 0-6-8Z"/></g>`),
+ gangfart:`<svg class="sign" viewBox="0 0 100 70"><rect x="2" y="2" width="96" height="66" rx="6" fill="${W}"/><rect x="6" y="6" width="88" height="58" rx="4" fill="${B}"/><g fill="${W}"><path d="M14 56V32l14-12 14 12v24h-10V42h-8v14Z"/><circle cx="60" cy="22" r="4.5"/><path d="M56 30h8l2 14-3 1-1 12h-3l-1-11-2 11h-3l1-13-3-1Z"/><circle cx="75" cy="34" r="3.5"/><path d="M72 40h6l1 9-2 1v7h-2v-6h-1v6h-2v-7l-2-1Z"/><circle cx="86" cy="54" r="3.5"/></g></svg>`
+};
+const signDrawn=k=>{const m=/^hast-(\d+)$/.exec(k);if(m)return ring(Y,`<text x="50" y="${m[1].length>2?61:63}" text-anchor="middle" font-family="Public Sans,Arial,sans-serif" font-weight="700" font-size="${m[1].length>2?30:38}" fill="${K}">${m[1]}</text>`);return SIGN[k]||SIGN.varning};
+
+// real Swedish sign artwork (Transportstyrelsen, public domain, via Wikimedia Commons); drawn fallback for anything else
+const SIGNIMG=new Set(["cirkulation","cykelbana","enkelriktat","fordonstrafik-forbjuden","gangfart","hast-30","hast-50","hast-70","huvudled","infart-forbjuden","motortrafikled","motorvag","omkorning-forbjuden","overgangsstalle","pabud-hoger","parkering-forbjuden","parkering","slut-huvudled","stopp-forbjuden","stopp","vajning","varning-alg","varning-jarnvag","varning-korsning","varning-kurva","varning-vagarbete","varning"]);
+const signSvg=k=>SIGNIMG.has(k)?`<img class="sign" src="img/signs/${k}.svg" alt="">`:signDrawn(k);
+// photos for situation pictures (Wikimedia Commons, credited in CREDITS)
+const PHOTO=new Set(["alcohol","battery","bicycle","brake","bus","car","child-seat","deer","distance","emergency","engine","ev","first-aid","fog","fuel","headlight","hill","ice","inspection","intersection","leaf","license","load","mirror","motorcycle","motorway","night","overtaking","parking","pedestrian","phone","pill","police","rain","road-markings","roundabout","seatbelt","snow","speed","tire","tired","tractor","traffic-light","trailer","train","tram","warning-triangle"]);
+const CREDITS=[{"t":"Car dashboard.jpg","a":"Mimiliz","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Car_dashboard.jpg"},{"t":"HK Central Queen's Road Volvo motor car in milk yellow color.JPG","a":"Ampetlorm","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:HK_Central_Queen%27s_Road_Volvo_motor_car_in_milk_yellow_color.JPG"},{"t":"93SE 4-dr Engine Bay 30.jpg","a":"Hip~commonswiki","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:93SE_4-dr_Engine_Bay_30.jpg"},{"t":"Swedish driving license - front.jpg","a":"Transportstyrelsen (Swedish Transport Agency)","l":"CC BY 4.0","u":"https://commons.wikimedia.org/wiki/File:Swedish_driving_license_-_front.jpg"},{"t":"Alarm bells! (25681917701).jpg","a":"Riley from Christchurch, New Zealand","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Alarm_bells!_(25681917701).jpg"},{"t":"All Season tire tread and code.JPG","a":"Ken T1381","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:All_Season_tire_tread_and_code.JPG"},{"t":"Road marking BUS - Bus Stop - Speeding cars at Pirnaischer Platz in Dresden - Image impression of a street photographer - December 2021.jpg","a":"Lupus in Saxonia","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Road_marking_BUS_-_Bus_Stop_-_Speeding_cars_at_Pirnaischer_Platz_in_Dresden_-_Image_impression_of_a_street_photographer_-_December_2021.jpg"},{"t":"Ellehammersvej 2009 ubt.jpg","a":"© 2009 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]","l":"CC BY 3.0","u":"https://commons.wikimedia.org/wiki/File:Ellehammersvej_2009_ubt.jpg"},{"t":"Swedish police car - panoramio.jpg","a":"Sundsvall","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Swedish_police_car_-_panoramio.jpg"},{"t":"Shizuoka Missing Parking Lot.JPG","a":"Halowand","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Shizuoka_Missing_Parking_Lot.JPG"},{"t":"Clifford Street bike lane in Providence.jpg","a":"Kenneth C. Zirkel","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Clifford_Street_bike_lane_in_Providence.jpg"},{"t":"Led traffic lights.jpg","a":"Petey21","l":"Public domain","u":"https://commons.wikimedia.org/wiki/File:Led_traffic_lights.jpg"},{"t":"Swedish motorway.JPG","a":"aerev","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Swedish_motorway.JPG"},{"t":"Naturschutzgebiet Billudden lub 2025-07-14 img13.jpg","a":"Lukas Beck","l":"CC BY 4.0","u":"https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Billudden_lub_2025-07-14_img13.jpg"},{"t":"Diagonal pedestrian crossing regeringsgatan with mood stockholm - master samuelsgatan stockholm sweden 2020 a.jpg","a":"Sinikka Halme","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Diagonal_pedestrian_crossing_regeringsgatan_with_mood_stockholm_-_master_samuelsgatan_stockholm_sweden_2020_a.jpg"},{"t":"Car Tail Lights on a Nighttime Road (51834252411).jpg","a":"ShenandoahNPS","l":"Public domain","u":"https://commons.wikimedia.org/wiki/File:Car_Tail_Lights_on_a_Nighttime_Road_(51834252411).jpg"},{"t":"Car headlight beams through the rain 02.jpg","a":"Kwameghana(Bright Kwame Ayisi)","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Car_headlight_beams_through_the_rain_02.jpg"},{"t":"Moose on the road in Sweden 001.jpg","a":"Renault Försäkring","l":"CC BY 3.0","u":"https://commons.wikimedia.org/wiki/File:Moose_on_the_road_in_Sweden_001.jpg"},{"t":"Breathalyzer study.jpg","a":"U.S. Air Force photo by Senior Airman Natasha Stannard","l":"Public domain","u":"https://commons.wikimedia.org/wiki/File:Breathalyzer_study.jpg"},{"t":"2024-08-31 Warndreieck vor Kurve.jpg","a":"Jaller94","l":"CC0","u":"https://commons.wikimedia.org/wiki/File:2024-08-31_Warndreieck_vor_Kurve.jpg"},{"t":"ASC Leiden - F. van der Kraaij Collection - 09 - 009 - Une jeune femme blanche européenne vérifie les bagages - Entre Dapaong et Kara, Togo - 1983.tif","a":"Fred van der Kraaij","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_F._van_der_Kraaij_Collection_-_09_-_009_-_Une_jeune_femme_blanche_europ%C3%A9enne_v%C3%A9rifie_les_bagages_-_Entre_Dapaong_et_Kara,_Togo_-_1983.tif"},{"t":"Close up of the exhaust pipe of a car.jpg","a":"Shixart1985","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Close_up_of_the_exhaust_pipe_of_a_car.jpg"},{"t":"Erste Hilfe 003 2026 02 17.jpg","a":"Friedrich Haag","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Erste_Hilfe_003_2026_02_17.jpg"},{"t":"Mist on fields next to snowy road in Brastad.jpg","a":"W.carter","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Mist_on_fields_next_to_snowy_road_in_Brastad.jpg"},{"t":"Don't text and drive 120308-F-YG475-081.jpg","a":"Airman 1st Class Alexxis Pons Abascal","l":"Public domain","u":"https://commons.wikimedia.org/wiki/File:Don%27t_text_and_drive_120308-F-YG475-081.jpg"},{"t":"Toyota Coaster overtaking.jpg","a":"Habib kaki","l":"CC0","u":"https://commons.wikimedia.org/wiki/File:Toyota_Coaster_overtaking.jpg"},{"t":"Car-SideMirror.jpg","a":"Johan","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Car-SideMirror.jpg"},{"t":"Ледяная дорога. Icy road. - panoramio.jpg","a":"Alex A","l":"CC BY 3.0","u":"https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0._Icy_road._-_panoramio.jpg"},{"t":"Old petrol pump in Kosovo.JPG","a":"Pudelek (Marcin Szala)","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Old_petrol_pump_in_Kosovo.JPG"},{"t":"Highway 400 Summer Backup.jpg","a":"Richard Smith","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Highway_400_Summer_Backup.jpg"},{"t":"Train signal at level crossing Gåseberg 3.jpg","a":"W.carter","l":"CC0","u":"https://commons.wikimedia.org/wiki/File:Train_signal_at_level_crossing_G%C3%A5seberg_3.jpg"},{"t":"Travel Trailer and Ford Truck, Glacier National Park 1960s.jpg","a":"John Lee","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Travel_Trailer_and_Ford_Truck,_Glacier_National_Park_1960s.jpg"},{"t":"Car seat belt 20160810.jpg","a":"Santeri Viinamäki","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Car_seat_belt_20160810.jpg"},{"t":"Linne rondellen.jpeg","a":"Salgo60","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Linne_rondellen.jpeg"},{"t":"Springgardenroad night.JPG","a":"The original uploader was Sprocket at English Wikipedia .","l":"CC BY-SA 2.5","u":"https://commons.wikimedia.org/wiki/File:Springgardenroad_night.JPG"},{"t":"Pills and medicines 02.jpg","a":"BuhaM","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Pills_and_medicines_02.jpg"},{"t":"Swedish Ambulance in Gothenburg.JPG","a":"Albin Olsson","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Swedish_Ambulance_in_Gothenburg.JPG"},{"t":"Modern child car seat closeup.jpg","a":"Shixart1985","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Modern_child_car_seat_closeup.jpg"},{"t":"Car battery.jpg","a":"Azorbli","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Car_battery.jpg"},{"t":"Goteborg Drottningtorget 1.jpg","a":"Andrzej Otrębski","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Goteborg_Drottningtorget_1.jpg"},{"t":"Valdemarsro, Malmö.jpg","a":"Jorchr","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Valdemarsro,_Malm%C3%B6.jpg"},{"t":"Bus stop Skalhamn Östra.jpg","a":"W.carter","l":"CC0","u":"https://commons.wikimedia.org/wiki/File:Bus_stop_Skalhamn_%C3%96stra.jpg"},{"t":"Steep hill sign, Chat Hill Road - geograph.org.uk - 6297902.jpg","a":"Stephen Craven","l":"CC BY-SA 2.0","u":"https://commons.wikimedia.org/wiki/File:Steep_hill_sign,_Chat_Hill_Road_-_geograph.org.uk_-_6297902.jpg"},{"t":"Foggy road - geograph.org.uk - 5633450.jpg","a":"Bob Harvey","l":"CC BY-SA 2.0","u":"https://commons.wikimedia.org/wiki/File:Foggy_road_-_geograph.org.uk_-_5633450.jpg"},{"t":"Electric Car recharging.jpg","a":"original: Michael Movchin edited by Felix Müller","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:Electric_Car_recharging.jpg"},{"t":"Large tractor, small road, Ainstable - geograph.org.uk - 6306464.jpg","a":"Christine Johnstone","l":"CC BY-SA 2.0","u":"https://commons.wikimedia.org/wiki/File:Large_tractor,_small_road,_Ainstable_-_geograph.org.uk_-_6306464.jpg"},{"t":"Motorcycle paramedic on Nathan Road in Jordan, Hong Kong.jpg","a":"Benlisquare","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Motorcycle_paramedic_on_Nathan_Road_in_Jordan,_Hong_Kong.jpg"},{"t":"Duck Crossing sign in Scania - Sweden 2013.jpg","a":"Timmy_L","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Duck_Crossing_sign_in_Scania_-_Sweden_2013.jpg"},{"t":"Foggy night at the parking lot.jpg","a":"W.carter","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Foggy_night_at_the_parking_lot.jpg"},{"t":"Mainz-Laubenheim - Rheintalstraße, Abzweig in die Nebenstraße.jpg","a":"ManuelB701","l":"CC0","u":"https://commons.wikimedia.org/wiki/File:Mainz-Laubenheim_-_Rheintalstra%C3%9Fe,_Abzweig_in_die_Nebenstra%C3%9Fe.jpg"},{"t":"E65 vid Svedala.jpg","a":"Jorchr","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:E65_vid_Svedala.jpg"},{"t":"Öresundståg åker igenom Alvesta, 20220808.jpg","a":"AleWi","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:%C3%96resundst%C3%A5g_%C3%A5ker_igenom_Alvesta,_20220808.jpg"},{"t":"Oresundsbron varningsskylt vindkansliga fordon 2015maj30 0003-2 (18128855198).jpg","a":"Johan Wessman / News Oresund","l":"CC BY 2.0","u":"https://commons.wikimedia.org/wiki/File:Oresundsbron_varningsskylt_vindkansliga_fordon_2015maj30_0003-2_(18128855198).jpg"}];
+
+/* ---------- line illustrations (48x48) ---------- */
+const CARB='<path d="M8 32H4v-6l6-2 6-8h16l6 8 6 2v6h-4M20 32h8"/><circle cx="14" cy="32" r="5"/><circle cx="34" cy="32" r="5"/><path d="M12 24h24M24 16v8"/>';
+const ILL={
+car:CARB,
+intersection:'<path d="M18 4v14H4M30 4v14h14M18 44V30H4M30 44V30h14M24 6v5M24 37v5M6 24h5M37 24h5"/>',
+roundabout:'<circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="16"/><path d="M24 8V2M24 40v6M8 24H2M40 24h6M33 10l-1 5 5 1"/>',
+motorway:'<path d="M6 44 20 6M42 44 28 6M24 42v-5M24 31v-4M24 21v-3M24 13v-2"/>',
+'traffic-light':'<rect x="16" y="3" width="16" height="35" rx="4"/><circle cx="24" cy="11" r="3"/><circle cx="24" cy="20.5" r="3"/><circle cx="24" cy="30" r="3"/><path d="M24 38v7"/>',
+pedestrian:'<circle cx="25" cy="7" r="3.5"/><path d="M24 14l-4 11 4 3v13M24 14l5 9 6 2M20 25l-6 2M24 28l-6 13"/>',
+bicycle:'<circle cx="11" cy="32" r="8"/><circle cx="37" cy="32" r="8"/><path d="M11 32l7-13h12l7 13M18 19l6 13H11M24 32l6-13M15 14h6M30 19l-2-5h5"/>',
+motorcycle:'<circle cx="10" cy="33" r="6"/><circle cx="38" cy="33" r="6"/><path d="M10 33l8-10h10l4 4h6l-4-10h-5M28 23l-4 10h-8M38 33l-5-10"/>',
+bus:'<rect x="8" y="5" width="32" height="33" rx="4"/><path d="M8 24h32M8 13h32M14 38v5M34 38v5"/><circle cx="15" cy="31" r="2"/><circle cx="33" cy="31" r="2"/>',
+tram:'<rect x="10" y="12" width="28" height="26" rx="4"/><path d="M10 24h28M16 38l-4 6M32 38l4 6M24 12V6M18 4h12"/><circle cx="17" cy="31" r="2"/><circle cx="31" cy="31" r="2"/>',
+emergency:CARB+'<path d="M21 10h6v6h-6zM24 3v3M15 6l3 3M33 6l-3 3"/>',
+train:'<rect x="12" y="4" width="24" height="32" rx="6"/><path d="M12 20h24M18 36l-6 8M30 36l6 8M14 44h20"/><circle cx="18" cy="28" r="2"/><circle cx="30" cy="28" r="2"/>',
+parking:'<rect x="8" y="5" width="32" height="38" rx="4"/><path d="M19 35V14h7a6 6 0 0 1 0 12h-7"/>',
+overtaking:'<path d="M24 4v6M24 18v6M24 32v6"/><rect x="30" y="20" width="10" height="16" rx="3"/><path d="M35 46v-4c0-4-17-6-17-14V10M13 15l5-6 5 6"/>',
+speed:'<path d="M7 35a17 17 0 1 1 34 0"/><path d="M24 35l9-11"/><circle cx="24" cy="35" r="2.5"/><path d="M12 23l3 2M24 15v4M36 23l-3 2"/>',
+distance:'<rect x="19" y="3" width="10" height="14" rx="3"/><rect x="19" y="31" width="10" height="14" rx="3"/><path d="M38 18v12M35 21l3-3 3 3M35 27l3 3 3-3M10 6v36"/>',
+rain:'<path d="M14 26a8 8 0 0 1 1-16 11 11 0 0 1 21 3 6.5 6.5 0 0 1-1 13Z"/><path d="M16 32l-2 5M24 32l-2 5M32 32l-2 5M20 40l-2 4M28 40l-2 4"/>',
+snow:'<path d="M24 4v40M7 14l34 20M7 34l34-20M20 7l4 4 4-4M20 41l4-4 4 4M7 19l5-3-1-6M41 29l-5 3 1 6M41 19l-5-3 1-6M7 29l5 3-1 6"/>',
+ice:'<path d="M18 30V8a4 4 0 0 1 8 0v22"/><circle cx="22" cy="35" r="6"/><path d="M22 30V17M34 10h10M39 5v10M35.5 6.5l7 7M42.5 6.5l-7 7"/>',
+fog:'<path d="M6 12h26M14 20h28M6 28h30M12 36h28M20 44h14"/>',
+night:'<path d="M30 6a17 17 0 1 0 12 27A14 14 0 0 1 30 6Z"/><path d="M39 9v5M36.5 11.5h5"/>',
+sun:'<circle cx="24" cy="24" r="8"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M10 38l4-4M34 14l4-4"/>',
+alcohol:'<path d="M14 5h20l-2 17a8 8 0 0 1-16 0ZM24 30v11M17 43h14M15 14h18"/>',
+pill:'<rect x="7" y="17" width="34" height="14" rx="7" transform="rotate(-35 24 24)"/><path d="M20 18l8 12"/>',
+phone:'<rect x="14" y="3" width="20" height="42" rx="4"/><path d="M21 8h6M22 39h4"/>',
+tired:'<path d="M5 27c5 6 14 6 19 0M7 32l-2 3M14.5 34v4M22 32l2 3M30 7h9l-9 10h9M35 23h6l-6 7h6"/>',
+'child-seat':'<path d="M13 5c-3 11-3 22 1 33h20M15 38l-2 6M32 38l2 6"/><circle cx="25" cy="14" r="4"/><path d="M23 20l-1 11h10M18 22l12 6"/>',
+seatbelt:'<circle cx="24" cy="11" r="6"/><path d="M9 44c0-10 6-18 15-18s15 8 15 18M15 28l16 16"/>',
+tire:'<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="8"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.5 10.5l4 4M33.5 33.5l4 4M10.5 37.5l4-4M33.5 14.5l4-4"/>',
+engine:'<path d="M7 20h19l6 6 10-6-6 16H7Z"/><path d="M13 20v-6h8v6M17 14v-4M42 31c-2 3-2 5 0 6 2-1 2-3 0-6Z"/>',
+brake:'<circle cx="24" cy="24" r="12"/><path d="M9 12a19 19 0 0 0 0 24M39 12a19 19 0 0 1 0 24M24 17v9M24 30v1"/>',
+headlight:'<path d="M22 12c-8 0-12 5-12 12s4 12 12 12Z"/><path d="M28 14l15-3M28 21l15-1M28 28h15M28 35l15 2"/>',
+leaf:'<path d="M9 39C9 19 21 8 41 8c0 19-11 31-32 31Z"/><path d="M9 39 29 19"/>',
+fuel:'<rect x="8" y="7" width="20" height="35" rx="2"/><path d="M8 19h20M28 15h6l4 4v16a3 3 0 0 1-6 0v-8h-4M5 42h26"/>',
+trailer:'<path d="M7 31H3v-5l4-1 4-6h10l4 6h2v6M15 31h4M29 28h4"/><circle cx="11" cy="31" r="3.5"/><circle cx="23" cy="31" r="3.5"/><rect x="33" y="17" width="12" height="13" rx="1"/><circle cx="39" cy="33" r="3"/>',
+deer:'<path d="M18 22c0 8 3 16 6 20 3-4 6-12 6-20-2-3-10-3-12 0Z"/><path d="M18 22l-6-6-4-8M12 16H6M30 22l6-6 4-8M36 16h6M14 10l-2-6M34 10l2-6M15 24l-5-1M33 24l5-1"/>',
+'warning-triangle':'<path d="M24 5 44 40H4Z"/><path d="M24 15 35 34H13Z"/><path d="M14 40l-3 5M34 40l3 5"/>',
+'first-aid':'<rect x="6" y="12" width="36" height="28" rx="3"/><path d="M18 12V8h12v4M24 19v14M17 26h14"/>',
+license:'<rect x="4" y="10" width="40" height="28" rx="3"/><circle cx="15" cy="21" r="4"/><path d="M9 32c1-4 3-5 6-5s5 1 6 5M26 18h12M26 24h12M26 30h8"/>',
+inspection:'<rect x="10" y="7" width="28" height="37" rx="3"/><path d="M18 7V3h12v4M16 19l3 3 5-5M28 20h6M16 31l3 3 5-5M28 32h6"/>',
+police:'<path d="M24 4 40 10v12c0 10-7 17-16 22C15 39 8 32 8 22V10Z"/><path d="M24 14l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1Z"/>',
+tractor:'<circle cx="14" cy="32" r="9"/><circle cx="38" cy="36" r="5"/><path d="M14 23V10h12l4 13h10v12M23 33h10M30 10V5"/>',
+mirror:'<path d="M6 15h28a7 7 0 0 1 7 7v4a7 7 0 0 1-7 7H6Z"/><path d="M6 19v10M41 24h4M13 21l12 6M30 20l-2 9"/>',
+hill:'<path d="M4 40h40V12Z"/><path d="M30 30h6M33 27v6"/>',
+'road-markings':'<path d="M5 45 17 3M43 45 31 3M12 45l8-42M24 44v-6M24 32v-5M24 22v-4M24 13v-3"/>',
+load:'<rect x="8" y="18" width="32" height="21" rx="2"/><path d="M16 18v-6h16v6M4 25h40M4 32h40"/>',
+battery:'<rect x="6" y="14" width="36" height="25" rx="3"/><path d="M12 14v-4h6v4M30 14v-4h6v4M12 26h7M33 22.5v7M29.5 26h7"/>',
+ev:'<path d="M18 4v10M30 4v10M12 14h24v6a12 12 0 0 1-24 0ZM24 32v12"/><path d="M26 17l-5 7h6l-5 7"/>'
+};
+const isSign=i=>i&&i.startsWith('sign-');
+function picture(i,c,cap=true){
+  if(isSign(i))return `<div class="pic c-Vägmärken">${signSvg(i.slice(5))}<i class="post"></i></div>`;
+  if(PHOTO.has(i))return `<div class="pic photo c-${c}"><img src="img/photo/${i}.jpg" alt="" loading="lazy">${cap?`<span class="cap">${c}</span>`:''}</div>`;
+  return `<div class="pic c-${c}"><svg class="ill" viewBox="0 0 48 48">${ILL[i]||ILL.car}</svg>${cap?`<span class="cap">${c}</span>`:''}</div>`;
+}
+function thumb(i,c){
+  if(isSign(i))return `<div class="th c-Vägmärken">${signSvg(i.slice(5)).replace('class="sign"','')}</div>`;
+  if(PHOTO.has(i))return `<div class="th photo"><img src="img/photo/${i}.jpg" alt="" loading="lazy"></div>`;
+  return `<div class="th c-${c}"><svg class="ill" viewBox="0 0 48 48">${ILL[i]||ILL.car}</svg></div>`;
+}
+
+/* ---------- data & state ---------- */
+const TESTS=[
+ {id:'t1',n:'Test 1',t:'Väjning, fart och stoppsträcka',s:'vajning',bg:'intersection'},
+ {id:'t2',n:'Test 2',t:'Parkering, ljus och mörker',s:'parkering-forbjuden',bg:'parking'},
+ {id:'t3',n:'Test 3',t:'Oskyddade trafikanter och halka',s:'overgangsstalle',bg:'pedestrian'},
+ {id:'t4',n:'Test 4',t:'Motorväg, omkörning och släp',s:'motorvag',bg:'motorway'},
+ {id:'t5',n:'Test 5',t:'Olyckor, varningar och underhåll',s:'varning-jarnvag',bg:'warning-triangle'}
+];
+const CATS=['Vägmärken','Trafikregler','Säkerhet','Människan','Fordon','Miljö'];
+const PASS=.8,SEC_PER_Q=50*60/70;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const app=document.getElementById('app');
+let BANK={};      // id -> array of questions (each with uid)
+let ALL={};       // uid -> question
+let cfg=Object.assign({count:25},store.get('tp-cfg',{}));
+if(![10,25,50,70].includes(cfg.count))cfg.count=25;
+delete cfg.skin;
+let hist=store.get('tp-hist',{});
+let miss=store.get('tp-miss',{}); // uid -> how many more times it was missed than answered right
+const wrong={get size(){return Object.keys(miss).filter(u=>ALL[u]).length}};
+function mark(u,ok){if(ok){if(miss[u]>1)miss[u]--;else delete miss[u]}else miss[u]=(miss[u]||0)+1;store.set('tp-miss',miss)}
+const weakest=()=>{const c={};Object.keys(miss).forEach(u=>{if(ALL[u])c[ALL[u].c]=(c[ALL[u].c]||0)+miss[u]});const s=Object.entries(c).sort((a,b)=>b[1]-a[1]);return s.length?s[0][0]:null};
+let run=null,view='hub',recapOnly=false;
+const saveState=()=>{document.body.classList.toggle('wide',!!run&&(view==='quiz'||view==='recap'));store.set('tp-run',run?{run,view,only:recapOnly}:null)};     // {test,label,uids,perm,ans,idx,done,start,limit}
+
+const saveCfg=()=>store.set('tp-cfg',cfg);
+const poolOf=id=>id==='mix'||id==='prov'?Object.keys(ALL):id==='fel'?Object.keys(miss).filter(u=>ALL[u]):BANK[id].map(q=>q.uid);
+const labelOf=id=>id==='prov'?'Prov':id==='mix'?'Blandat':id==='fel'?'Mina fel':TESTS.find(t=>t.id===id).n;
+
+/* ---------- hub ---------- */
+const PROV_N=70;
+const bestOf=id=>{const h=hist[id]||[];return h.length?h.reduce((b,x)=>x.r/x.n>b.r/b.n||(x.r/x.n===b.r/b.n&&x.n>b.n)?x:b):null};
+const lastOf=id=>(hist[id]||[])[0]||null;
+const sc=x=>x?`${x.r}/${x.n}`:'–';
+// score colour: green at the pass mark, yellow from 60 %, red below
+const tier=x=>!x?'':x.r/x.n>=PASS?'sc-g':x.r/x.n>=.6?'sc-y':'sc-r';
+const scoreLine=id=>{const l=lastOf(id),b=bestOf(id);return l?`<span>Senast <b class="${tier(l)}">${sc(l)}</b></span><span>Bäst <b class="${tier(b)}">${sc(b)}</b></span>`:''};
+function hub(){
+  run=null;view='hub';saveState();
+  const h=hist.prov||[],passN=h.filter(x=>x.r>=Math.ceil(x.n*PASS)).length;
+  const recent=h.slice(0,12).reverse();
+  const bars=recent.map(x=>`<i class="${x.r>=Math.ceil(x.n*PASS)?'ok':''}" style="height:${Math.max(6,x.r/x.n*100)}%" title="${x.r}/${x.n}"></i>`).join('');
+  const card=t=>`<button class="test" data-start="${t.id}"><span class="bgimg" style="background-image:url('img/cards/${t.id}.jpg')" aria-hidden="true"></span><div><div class="n">${t.n}</div><h3>${t.t}</h3></div><div class="plate">${signSvg(t.s)}<i></i></div>${lastOf(t.id)?`<div class="meta">${scoreLine(t.id)}</div>`:''}</button>`;
+  const total=Object.keys(ALL).length;
+  app.innerHTML=`<div class="head"><div><h1>Teoriprov B</h1></div></div>
+  <section class="ova">
+   <div class="ovahead"><div><h2>Öva</h2><p class="lede">Facit när du lämnat in.</p></div></div>
+   <div class="grid">${TESTS.map(card).join('')}
+    <button class="test mix" data-start="mix"><span class="bgimg" style="background-image:url('img/cards/mix.jpg')" aria-hidden="true"></span><div><h3>Blandat</h3></div>${lastOf('mix')?`<div class="meta">${scoreLine('mix')}</div>`:''}</button>
+   </div>
+   <button class="test fel" data-start="fel" ${wrong.size?'':'disabled'}><div><div class="n">Öva på mina fel</div><h3>${wrong.size?'Det du har svårt för':'Inga fel sparade än'}</h3></div>${wrong.size?`<span class="go">Öva ${wrong.size} ${wrong.size===1?'fråga':'frågor'} <i>→</i></span>`:''}<div class="meta"><span>${wrong.size?(weakest()?`Mest fel inom <b>${weakest()}</b>`:''):'Frågor du svarar fel på, i prov eller övning, hamnar här. Rätt svar plockar bort dem.'}</span></div></button>
+  </section>
+  <section class="provcard">
+   <div class="pl">
+    <p class="kick">Prov</p>
+    <h2>Testa dig när du har övat</h2>
+    <p class="pd">${PROV_N} slumpade frågor ur alla ${total}. 50 minuter, ${Math.ceil(PROV_N*PASS)} rätt för godkänt. Resultatet sparas.</p>
+    <button class="btn p" data-start="prov">Starta prov</button>
+   </div>
+   <div class="pr">
+    ${h.length?`<div class="pstats"><div><b>${sc(bestOf('prov'))}</b>bäst</div><div><b>${sc(h[0])}</b>senast</div><div><b>${passN}/${h.length}</b>godkända</div></div><div class="spark" aria-label="Senaste proven">${bars}<span class="line" style="bottom:${PASS*100}%"></span></div>`:`<p class="pd">Inga prov gjorda än. Ditt bästa och senaste resultat hamnar här.</p>`}
+   </div>
+  </section>
+  <p class="note">Egna övningsfrågor baserade på trafikreglerna, inte frågor från det riktiga provet. Det riktiga provet har 70 frågor på 50 minuter, varav 65 räknas, och kräver 52 rätt.</p>
+  <details class="credits"><summary>Bildkällor</summary><p>Vägmärken: Transportstyrelsen, via Wikimedia Commons (allmän egendom). Foton från Wikimedia Commons:</p><ul>${CREDITS.map(c=>`<li><a href="${esc(c.u)}">${esc(c.t)}</a>${c.a?` · ${esc(c.a)}`:''} · ${esc(c.l)}</li>`).join('')}</ul></details>`;
+  app.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>b.dataset.start==='prov'?startRun('prov'):askCount(b.dataset.start));
+  enter('hub');
+}
+
+const musicBtn=()=>`<button class="music ${music.on?'on':''}" id="music" aria-pressed="${music.on}" title="${music.on?'Stäng av musiken':'Spela musik'}" aria-label="Musik"><svg viewBox="0 0 20 20" aria-hidden="true"><g transform="translate(-.9 .5)"><path d="M8 14.5V4.2l8-1.7v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="5.8" cy="14.6" rx="2.4" ry="1.9" fill="currentColor"/><ellipse cx="13.8" cy="12.6" rx="2.4" ry="1.9" fill="currentColor"/></g><path class="slash" d="M2.75 2.75 17.25 17.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>`;
+/* ---------- background music: a 14 s loop, gapless through Web Audio, off until clicked ---------- */
+// loop.wav is exactly one pass of the song (707708 samples at 48 kHz, no encoder padding), cut from the middle of
+// the 40-minute version with its own continuation blended into the start, so looping it has no seam.
+document.addEventListener('click',e=>{if(e.target.closest('#music'))toggleMusic()});
+// volume: slider 2..100, squared so the low end is fine-grained; the first time it starts very low (VOL0)
+const VOL0=6,volGain=v=>.6*(v/100)**2;
+function setGain(g,sec){const t=music.ctx.currentTime,p=music.gain.gain;p.cancelScheduledValues(t);p.setValueAtTime(p.value,t);p.linearRampToValueAtTime(g,t+sec)}
+const SPK='<path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/>';
+const music={on:false,ctx:null,gain:null,src:null,buf:null,loading:false};
+document.body.insertAdjacentHTML('afterbegin',`<div class="music-wrap" id="musicwrap">${musicBtn()}<div class="music-pop" id="vol" role="group" aria-label="Volym" hidden><svg viewBox="0 0 16 16" aria-hidden="true">${SPK}</svg><input type="range" id="volr" min="2" max="100" value="${cfg.vol??VOL0}" autocomplete="off" aria-label="Volym"><svg viewBox="0 0 16 16" aria-hidden="true">${SPK}<path d="M10.5 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6.5 6.5 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div></div>`);
+{ // the slider shows while the pointer (or focus) is on the button or the slider, and closes 250 ms after it leaves
+  const w=document.getElementById('musicwrap'),pop=document.getElementById('vol'),r=document.getElementById('volr');let t=0;
+  r.value=cfg.vol??VOL0; // set it here too: a reload's form restore must not bring back an old position
+  // keyboard focus (focus-visible) keeps it open too; a mouse click's focus does not
+  const show=()=>{clearTimeout(t);pop.hidden=false},hide=()=>{clearTimeout(t);t=setTimeout(()=>{if(!w.matches(':hover')&&!w.querySelector(':focus-visible'))pop.hidden=true},250)};
+  w.addEventListener('pointerenter',show);w.addEventListener('pointerleave',hide);
+  w.addEventListener('focusin',()=>{if(w.querySelector(':focus-visible'))show()});w.addEventListener('focusout',hide);
+  r.addEventListener('input',()=>{const v=+r.value;cfg.vol=v;saveCfg();if(music.on)setGain(volGain(v),.08)}); // saved as you drag, live while playing
+}
+async function toggleMusic(){
+  if(music.on){music.on=false;try{const t=music.ctx.currentTime;music.gain.gain.cancelScheduledValues(t);music.gain.gain.setValueAtTime(music.gain.gain.value,t);music.gain.gain.linearRampToValueAtTime(0,t+.4);setTimeout(()=>{if(!music.on)music.ctx.suspend()},450)}catch(e){}}
+  else{
+    music.on=true;
+    try{
+      if(!music.ctx){const AC=window.AudioContext||window.webkitAudioContext;try{music.ctx=new AC({sampleRate:48000})}catch(e){music.ctx=new AC()}music.gain=music.ctx.createGain();music.gain.gain.value=0;music.gain.connect(music.ctx.destination)}
+      await music.ctx.resume();
+      if(!music.buf&&!music.loading){music.loading=true;const ab=await (await fetch('audio/loop.wav')).arrayBuffer();music.buf=await music.ctx.decodeAudioData(ab);music.loading=false}
+      if(!music.src&&music.buf){music.src=music.ctx.createBufferSource();music.src.buffer=music.buf;music.src.loop=true;music.src.connect(music.gain);music.src.start()}
+      const t=music.ctx.currentTime;music.gain.gain.cancelScheduledValues(t);music.gain.gain.setValueAtTime(music.gain.gain.value,t);music.gain.gain.linearRampToValueAtTime(volGain(cfg.vol??VOL0),t+.6);
+    }catch(e){music.on=false;music.loading=false}
+  }
+  document.querySelectorAll('#music').forEach(x=>{x.classList.toggle('on',music.on);x.setAttribute('aria-pressed',music.on);x.title=music.on?'Stäng av musiken':'Spela musik'});
+}
+
+/* ---------- motion helpers: animate only what changed ---------- */
+let lastEnter='',enterT=0,prevProg=0;
+function enter(key){
+  if(key===lastEnter)return;lastEnter=key;
+  app.classList.remove('enter');void app.offsetWidth;app.classList.add('enter');
+  clearTimeout(enterT);enterT=setTimeout(()=>app.classList.remove('enter'),700);
+}
+
+/* ---------- count picker, shown after choosing a quiz ---------- */
+function askCount(id){
+  const max=poolOf(id).length;if(!max)return;
+  const opts=[10,25,50,70].filter(n=>n<max);
+  if(!opts.length||max<=70)opts.push(max);
+  const def=opts.includes(cfg.count)?cfg.count:opts.filter(n=>n<=cfg.count).pop()||opts[0];
+  const dl=document.createElement('dialog');dl.className='ask';
+  dl.innerHTML=`<p class="kick">${id==='fel'?'Öva på mina fel':'Öva'}</p><h2>${esc(labelOf(id))}</h2>${lastOf(id)?`<p class="hs">Senast <b class="${tier(lastOf(id))}">${sc(lastOf(id))}</b> · Bäst <b class="${tier(bestOf(id))}">${sc(bestOf(id))}</b></p>`:''}<p class="lede">Hur många frågor vill du köra?</p>
+   <div class="picks">${opts.map(n=>`<button class="num" data-c="${n}" ${n===def?'autofocus':''}><b>${n}</b><span>${n===max&&n<70?'alla':'frågor'}</span></button>`).join('')}</div>
+   <button class="link" data-x>Avbryt</button>`;
+  document.body.appendChild(dl);
+  const close=()=>{dl.close();dl.remove()};
+  dl.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dl.addEventListener('click',e=>{if(e.target===dl)close()});
+  dl.querySelector('[data-x]').onclick=close;
+  dl.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const n=+b.dataset.c;if(id!=='fel'){cfg.count=n;saveCfg()}close();startRun(id,n)});
+  dl.showModal();
+}
+
+/* ---------- quiz ---------- */
+function startRun(id,count){
+  const pool=poolOf(id);if(!pool.length)return;
+  const prov=id==='prov',n=prov?PROV_N:(count||cfg.count);
+  let order=shuf(pool);
+  if(id==='fel')order.sort((a,b)=>miss[b]-miss[a]); // most-missed first, ties stay random
+  const uids=shuf(order.slice(0,Math.min(n,pool.length))); // picked now, at start
+  run={test:id,label:labelOf(id),mode:prov?'prov':'ova',uids,perm:uids.map(()=>shuf([0,1,2,3])),ans:{},idx:0,done:false,start:Date.now()};
+  run.limit=prov?Math.round(uids.length*SEC_PER_Q):0;
+  window.scrollTo(0,0);quiz();
+}
+const Qof=i=>ALL[run.uids[i]];
+const right=i=>run.ans[i]!==undefined&&run.perm[i][run.ans[i]]===0;
+const left=()=>Math.max(0,run.limit-Math.floor((Date.now()-run.start)/1000));
+const mmss=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+
+function pick(k){
+  if(!run||run.idx<0||run.done)return;
+  const fresh=run.ans[run.idx]===undefined; // only a first answer moves on; changing one stays put
+  if(run.ans[run.idx]===k)delete run.ans[run.idx]; // clicking the chosen answer again clears it
+  else run.ans[run.idx]=k; // can be changed until handed in
+  run.justPicked=k;
+  quiz();
+  // a first answer jumps to the next unanswered question (wrapping to the start) once the pick has shown; changing or clearing one stays put
+  clearTimeout(pick.t);
+  const at=run.idx;
+  const n=run.uids.length;let nx=-1;
+  for(let j=1;j<n;j++){const c=(at+j)%n;if(run.ans[c]===undefined){nx=c;break}}
+  if(fresh&&run.ans[at]!==undefined&&nx>=0)pick.t=setTimeout(()=>{if(run&&!run.done&&run.idx===at)go(nx)},300);
+}
+function go(i){if(run&&i>=0&&i<run.uids.length){run.idx=i;quiz()}}
+function finish(){
+  run.done=true;
+  run.uids.forEach((u,i)=>mark(u,right(i)));
+  if(run.test!=='fel'){const r=run.uids.filter((_,i)=>right(i)).length;(hist[run.test]=hist[run.test]||[]).unshift({r,n:run.uids.length,d:Date.now()});hist[run.test]=hist[run.test].slice(0,20);store.set('tp-hist',hist)}
+  run.idx=-1;window.scrollTo(0,0);result();
+}
+
+function confirmExit(answered,n){
+  const dl=document.createElement('dialog');dl.className='ask';
+  dl.innerHTML=`<h2>Avsluta testet?</h2><p class="lede">${answered?`Du har svarat på ${answered} av ${n} frågor. Svaren sparas inte och testet räknas inte.`:'Du har inte svarat på något än.'}</p><div class="nav" style="margin-top:20px;justify-content:flex-end"><button class="btn" data-k>Fortsätt testet</button><button class="btn p exitgo" data-x>Avsluta</button></div>`;
+  document.body.appendChild(dl);
+  const close=()=>{dl.close();dl.remove()};
+  dl.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dl.addEventListener('click',e=>{if(e.target===dl)close()});
+  dl.querySelector('[data-k]').onclick=close;
+  dl.querySelector('[data-x]').onclick=()=>{close();hub()};
+  dl.showModal();dl.querySelector('[data-k]').focus();
+}
+
+function quiz(){
+  if(run.idx<0||run.done)return result();
+  view='quiz';
+  const i=run.idx,q=Qof(i),a=run.ans[i],n=run.uids.length,answered=Object.keys(run.ans).length,left_=n-answered;
+  run.seen=Math.max(run.seen||0,i);saveState();
+  const opts=run.perm[i].map((o,k)=>`<button class="opt ${k===a?'sel':''}" data-o="${k}" aria-pressed="${k===a}"><span class="k">${'ABCD'[k]}</span><span>${esc(q.o[o])}</span></button>`).join('');
+  const lastQ=i===n-1;
+  const nav=`<div class="pnav"><button class="btn" data-go="${i-1}" ${i?'':'disabled style="visibility:hidden"'}>← Föregående</button><button class="btn p" data-go="${i+1}" ${lastQ?'disabled style="visibility:hidden"':''}>Nästa →</button></div>`;
+  const fin=left_?'':`<div class="finbox ready"><div class="nav"><button class="btn p finbtn" id="fin"><span class="lbl">Lämna in</span><svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.8 4.3 12.5 8l-3.7 3.7"/></svg><svg class="done" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.3 3.3L15.2 7"/></svg></button></div></div>`; // hand-in appears only once every question is answered
+  const meta=`${run.mode==='prov'?`<span>Tid kvar <b id="tm" class="${left()<120?'low':''}">${mmss(left())}</b></span>`:''}`;
+  const list=run.uids.map((_,k)=>{const st=run.ans[k]!==undefined?'a':k<run.seen?'skip':'';return `<li><button class="${st}${k===i?' cur':''}" data-go="${k}"><span class="no">${k+1}</span><span class="tx" title="${esc(Qof(k).q)}">${esc(Qof(k).s||Qof(k).q)}</span></button></li>`}).join('');
+  app.innerHTML=`<div class="qtop"><div class="tt"><span class="t">${esc(run.label)}</span><span class="qn">Fråga <b>${i+1}</b> / ${n}</span></div><div class="r">${meta}<button class="btn exit" id="exit">Avsluta</button></div></div>
+  <div class="prog"><i style="width:${(answered/n*100).toFixed(1)}%"></i></div>
+  <div class="qwrap"><div class="qgrid"><div class="pcol">${picture(q.i,q.c)}${nav}</div><div><p class="cat">${esc(q.c)}</p><h2 class="q">${esc(q.q)}</h2><div class="opts">${opts}</div></div></div>
+  <aside class="qlist"><p class="ql-h"><span>Frågor</span><span>${answered}/${n}</span></p><ol>${list}</ol>${fin}</aside></div>`;
+  const qk='quiz:'+run.start+':'+i;
+  if(!lastEnter.startsWith('quiz:'+run.start+':'))enter(qk);
+  else if(lastEnter!==qk){const d=i>+lastEnter.split(':')[2]?'fwd':'back';lastEnter=qk;const g=app.querySelector('.qgrid>div:last-child');if(g)g.classList.add('slide',d)}
+  const pb=app.querySelector('.prog i'),np=answered/n*100;
+  if(pb){pb.style.width=prevProg+'%';pb.getBoundingClientRect();pb.style.width=np+'%';prevProg=np}
+  if(run.justPicked!==undefined){const o=app.querySelector('.opt.sel');if(o)o.classList.add('pop');run.justPicked=undefined}
+  app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>pick(+b.dataset.o));
+  app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+  const ol=app.querySelector('.qlist ol'),cur=app.querySelector('.qlist .cur');if(ol&&cur&&ol.scrollHeight>ol.clientHeight){const t=cur.offsetTop-ol.offsetTop;if(t<ol.scrollTop||t>ol.scrollTop+ol.clientHeight-40)ol.scrollTop=t-ol.clientHeight/2}
+  const f=document.getElementById('fin');
+  if(f)f.onclick=()=>{
+    if(Object.keys(run.ans).length!==n||f.classList.contains('sending'))return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return finish();
+    f.classList.add('sending');f.closest('.finbox').classList.add('sending');setTimeout(finish,650); // let the check draw before the result opens
+  };
+  const x=document.getElementById('exit');
+  x.onclick=()=>confirmExit(answered,n);
+}
+
+/* ---------- recap: every question on one scrolling page ---------- */
+const ICK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ICX='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+function recap(only){
+  view='recap';recapOnly=!!only;saveState();
+  const n=run.uids.length,ix=run.uids.map((_,i)=>i),bad=ix.filter(i=>!right(i));
+  if(only&&!bad.length)only=false;
+  const list=(only?bad:ix).map(i=>{
+    const q=Qof(i),a=run.ans[i],ok=right(i);
+    const opts=run.perm[i].map((o,k)=>{
+      const corr=o===0,mine=a===k;
+      const cls=corr?'rc-ok':mine?'rc-no':'';
+      return `<div class="opt ${corr?'ok':mine?'no':''}${mine?' mine':''}"><span class="k">${corr?ICK:mine?ICX:'ABCD'[k]}</span><span>${esc(q.o[o])}</span>${mine?'<em>Ditt svar</em>':''}</div>`}).join('');
+    return `<article class="rc ${ok?'':'wrong'}" id="rc${i}">${picture(q.i,q.c,false)}<div><div class="rch"><p class="cat">Fråga ${i+1} · ${esc(q.c)}${a===undefined?' · <b class="un">Obesvarad</b>':''}</p><span class="res-badge ${ok?'ok':'no'}">${ok?ICK:ICX}</span></div><h3>${esc(q.q)}</h3><div class="opts">${opts}</div><p class="why">${esc(q.e)}</p></div></article>`}).join('');
+  app.innerHTML=`<div class="qtop"><div><button class="link" id="back">← Resultat</button> <span class="t">&nbsp;${esc(run.label)}</span></div><div class="r"><div class="seg" role="group" aria-label="Visa"><button data-f="all" aria-pressed="${!only}">Alla ${n}</button><button data-f="bad" aria-pressed="${!!only}" ${bad.length?'':'disabled'}>Fel ${bad.length}</button></div></div></div>
+  <div class="rclist">${list}</div>
+  <div class="nav" style="justify-content:flex-start;margin-top:28px"><button class="btn" id="back2">Till resultatet</button><button class="btn p" id="again">Nytt urval</button></div>`;
+  enter('recap:'+run.start+':'+!!only);
+  const back=()=>{window.scrollTo(0,0);result()};
+  document.getElementById('back').onclick=back;document.getElementById('back2').onclick=back;
+  document.getElementById('again').onclick=()=>startRun(run.test);
+  app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{recap(b.dataset.f==='bad');});
+}
+
+function result(){
+  view='result';saveState();
+  const n=run.uids.length,r=run.uids.filter((_,i)=>right(i)).length,need=Math.ceil(n*PASS),pass=r>=need;
+  const ix=run.uids.map((_,i)=>i);
+  const rows=CATS.map(c=>{const s=ix.filter(i=>Qof(i).c===c);if(!s.length)return'';const ok=s.filter(right).length;return `<div class="row"><span>${c}</span><div class="track"><i style="width:${ok/s.length*100}%"></i></div><span>${ok}/${s.length}</span></div>`}).join('');
+  const wr=ix.filter(i=>!right(i)).map(i=>{const q=Qof(i),a=run.ans[i];return `<div class="wi">${thumb(q.i,q.c)}<div><p class="q2">${esc(q.q)}</p><p class="you">${a===undefined?'Obesvarad':'Ditt svar: '+esc(q.o[run.perm[i][a]])}</p><p class="ans">Rätt: ${esc(q.o[0])}</p><p class="why">${esc(q.e)}</p></div></div>`}).join('');
+  const secs=Math.round((Date.now()-run.start)/1000);
+  app.innerHTML=`<div class="qtop"><div><button class="link" id="home">← Till start</button> <span class="t">&nbsp;${esc(run.label)}</span></div><div class="r"><span>${n} frågor · ${run.mode==='prov'?'prov':'övning'}${run.test!=='fel'?', sparat':''} · ${mmss(secs)}</span></div></div>
+  <div class="res"><div><div class="big">${r}<span> / ${n}</span></div><div class="verdict ${pass?'':'fail'}"><i></i>${pass?'Godkänt':'Inte godkänt'}</div><p style="color:var(--mute);margin:0">${Math.round(r/n*100)} % rätt. Gräns ${need} rätt (80 %).</p>
+   <div class="nav" style="justify-content:flex-start"><button class="btn p" id="again">Nytt urval</button><button class="btn" id="review">Gå igenom svaren</button>${wrong.size&&run.test!=='fel'?`<button class="btn" id="fel">Öva på mina fel (${wrong.size})</button>`:''}</div></div>
+   <div><p class="cat" style="margin-bottom:12px">Per område</p><div class="rows">${rows}</div></div></div>
+  ${wr?`<div class="wl"><h2>Att titta på igen</h2>${wr}</div>`:''}`;
+  enter('result:'+run.start);prevProg=0;
+  document.getElementById('home').onclick=hub;
+  document.getElementById('again').onclick=()=>startRun(run.test);
+  document.getElementById('review').onclick=()=>{window.scrollTo(0,0);recap(false)};
+  const fe=document.getElementById('fel');if(fe)fe.onclick=()=>startRun('fel');
+}
+
+setInterval(()=>{if(!run||run.mode!=='prov'||run.done||run.idx<0)return;const t=document.getElementById('tm');if(t){t.textContent=mmss(left());t.classList.toggle('low',left()<120)}if(left()<=0)finish()},1000);
+document.addEventListener('keydown',e=>{if(!run||run.idx<0||run.done||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]'))return;const k='abcd'.indexOf(e.key.toLowerCase()),d='1234'.indexOf(e.key);
+  const opts=[...app.querySelectorAll('.opts [data-o]')],on=opts.indexOf(document.activeElement);
+  if(k>=0)pick(k);else if(d>=0)pick(d);
+  else if(e.key===' '&&on>=0)e.preventDefault(); // space does nothing on an option; Enter picks
+  else if(e.key==='Enter'&&on>=0){ // Enter picks the focused option, and keeps focus on it if we stay on this question
+    e.preventDefault();const at=run.idx,o=+opts[on].dataset.o;pick(o);
+    if(run.idx===at)app.querySelector('.opts [data-o="'+o+'"]')?.focus();
+  }
+  else if(e.key==='ArrowRight'||e.key==='Enter'){e.preventDefault();if(run.idx<run.uids.length-1)go(run.idx+1)}
+  else if(e.key==='ArrowLeft'){e.preventDefault();if(run.idx>0)go(run.idx-1)}
+  else if(e.key==='ArrowDown'||e.key==='ArrowUp'){ // up/down walk the options; start from the chosen one, or the top
+    if(!opts.length)return;e.preventDefault();
+    const cur=on>=0?on:opts.findIndex(b=>b.getAttribute('aria-pressed')==='true'),dn=e.key==='ArrowDown';
+    const nx=cur<0?(dn?0:opts.length-1):Math.min(opts.length-1,Math.max(0,cur+(dn?1:-1)));
+    opts[nx].focus();
+  }
+});
+
+window.claude?.hot?.snapshot?.(()=>({run,view,only:recapOnly}));
+async function boot(d){
+  try{
+    const res=await Promise.all(TESTS.map(t=>fetch(`tests/test${t.id.slice(1)}.json`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));
+    TESTS.forEach((t,k)=>{BANK[t.id]=res[k].map((q,j)=>{const u=`${t.id}-${j}`;q.uid=u;ALL[u]=q;return q})});
+  }catch(e){app.innerHTML='<p class="loading">Kunde inte ladda frågorna. Ladda om sidan.</p>';return}
+  const st=d&&d.run?d:store.get('tp-run',null); // hot reload first, otherwise where the user left off
+  if(st&&st.run&&st.run.uids&&st.run.uids.every(u=>ALL[u])){run=st.run;if(st.view==='recap')recap(st.only);else if(st.view==='result'||run.done)result();else quiz()}else hub();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>

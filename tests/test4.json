@@ -1,0 +1,912 @@
+[
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Motorväg börjar",
+      "Motortrafikled börjar",
+      "Huvudled börjar",
+      "Väg med flera körfält börjar"
+    ],
+    "e": "Märket anger att en motorväg börjar. Där gäller särskilda regler, bland annat förbud mot att vända, backa och stanna utom i nödfall.",
+    "i": "sign-motorvag",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vilka fordon får köra på vägen som börjar vid märket?",
+    "o": [
+      "Motordrivna fordon som kan och får köra i minst 40 km/h",
+      "Alla motordrivna fordon, även mopeder klass I och traktorer",
+      "Motordrivna fordon som är konstruerade för att köra i minst 50 km/h",
+      "Personbilar, bussar och lastbilar men inte motorcyklar"
+    ],
+    "e": "Motorväg är bara till för motordrivna fordon som är konstruerade för och får köras i minst 40 km/h. Gående, cyklister och mopeder får inte färdas där.",
+    "i": "sign-motorvag",
+    "s": "Vägen vid märket"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Motortrafikled börjar",
+      "Motorväg börjar",
+      "Väg för endast tunga fordon börjar",
+      "Huvudled med mötesfri trafik börjar"
+    ],
+    "e": "Märket visar att en motortrafikled börjar. Den liknar motorväg men kan ha mötande trafik utan mittremsa.",
+    "i": "sign-motortrafikled",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller på vägen som börjar vid märket?",
+    "o": [
+      "Det är förbjudet att vända och backa",
+      "Du får vända om vägen är tom",
+      "Du får parkera på vägrenen dagtid",
+      "Du får cykla på vägrenen"
+    ],
+    "e": "På motortrafikled gäller samma förbud som på motorväg: du får inte vända, backa eller stanna utom i nödfall.",
+    "i": "sign-motortrafikled",
+    "s": "Vägen vid märket"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid en heldragen mittlinje (spärrlinje)?",
+    "o": [
+      "Den får inte korsas eller överskridas",
+      "Den får korsas vid omkörning om sikten är god",
+      "Den får korsas av motorcyklar men inte bilar",
+      "Den visar bara var vägen är smal"
+    ],
+    "e": "En spärrlinje är heldragen och får inte korsas eller överskridas. Den sätts där det är farligt att köra om eller byta körfält.",
+    "i": "road-markings",
+    "s": "Spärrlinje"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad visar en mittlinje med långa streck och korta mellanrum (varningslinje)?",
+    "o": [
+      "Att en fara närmar sig, t.ex. skymd sikt eller en spärrlinje",
+      "Att du får köra om utan särskild försiktighet så länge den varar",
+      "Att vägen strax smalnar av och blir enkelriktad",
+      "Att högra körfältet är reserverat för bussar och taxi"
+    ],
+    "e": "Varningslinjen har längre streck än mellanrum. Den varnar för en fara framåt och får korsas, men bara med stor försiktighet.",
+    "i": "road-markings",
+    "s": "Varningslinje"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder en rad med vita trianglar tvärs över körfältet, med spetsarna mot dig?",
+    "o": [
+      "Väjningslinje – du har väjningsplikt",
+      "Stopplinje – du har stopplikt",
+      "Farthinder – sänk farten till högst 30 km/h",
+      "Övergångsställe för cyklister"
+    ],
+    "e": "Trianglarna är en väjningslinje. Den visar var du ska stanna om du behöver lämna företräde.",
+    "i": "road-markings",
+    "s": "Hajtänder"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Du kommer till en bred, heldragen linje tvärs över körfältet vid ett stoppmärke. Vad gäller?",
+    "o": [
+      "Du ska stanna helt vid linjen",
+      "Du ska sakta in till gångfart vid linjen",
+      "Du ska stanna vid linjen bara om det kommer trafik",
+      "Linjen visar var gående får korsa vägen"
+    ],
+    "e": "Det är en stopplinje. Vid stopplikt ska fordonet stanna helt vid stopplinjen, oavsett om det kommer trafik.",
+    "i": "road-markings",
+    "s": "Stopplinje"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Mitt på vägen går en spärrlinje bredvid en streckad linje. Den streckade linjen ligger närmast dig. Vad gäller?",
+    "o": [
+      "Du får korsa dem, t.ex. för omkörning, om det kan ske säkert",
+      "Du får aldrig korsa dem, eftersom en spärrlinje ingår i markeringen",
+      "Du får korsa dem bara för att svänga vänster in på en tomt",
+      "Bara mötande trafik får korsa dem, och bara vid omkörning"
+    ],
+    "e": "Vid en kombination får linjerna korsas från den sida där den streckade linjen är närmast. Från spärrlinjens sida är det förbjudet.",
+    "i": "road-markings",
+    "s": "Spärr- och streckad"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad betyder märket?",
+    "o": [
+      "Förbud mot att köra om motordrivna fordon med fler än två hjul",
+      "Förbud mot att köra om alla fordon, även cyklister och mopedister",
+      "Förbud mot att byta körfält för att köra om tung trafik",
+      "Förbud mot att köra om fordon som håller hastighetsgränsen"
+    ],
+    "e": "Omkörningsförbudet gäller motordrivna fordon. Du får fortfarande köra om t.ex. cyklister, tvåhjuliga mopeder och motorcyklar utan sidvagn.",
+    "i": "sign-omkorning-forbjuden",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad varnar märket för?",
+    "o": [
+      "Vägarbete",
+      "Risk för stenskott",
+      "Ojämn väg",
+      "Arbetsfordon som korsar vägen"
+    ],
+    "e": "Märket varnar för vägarbete. Räkna med smalare körfält, sänkt hastighet och arbetare nära vägen.",
+    "i": "sign-varning-vagarbete",
+    "s": "Varningsmärke"
+  },
+  {
+    "c": "Vägmärken",
+    "q": "Vad gäller vid märket?",
+    "o": [
+      "Du har väjningsplikt mot trafik på den korsande vägen",
+      "Du har stopplikt och ska alltid stanna helt",
+      "Du kör på huvudled och har företräde i nästa korsning",
+      "Högerregeln gäller i korsningen, oavsett körriktning"
+    ],
+    "e": "Märket betyder väjningsplikt. Du ska sakta in och stanna vid behov, så att korsande trafik kan passera utan hinder.",
+    "i": "sign-vajning",
+    "s": "Vägmärke"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör ut på en motorväg via påfarten. Vad gör du?",
+    "o": [
+      "Anpassar farten i accelerationsfältet och lämnar företräde",
+      "Stannar i slutet av påfarten och väntar på en lucka i trafiken",
+      "Kör ut direkt, eftersom trafiken på motorvägen har väjningsplikt mot dig",
+      "Kör ut i vänster körfält direkt för att slippa trafiken i höger"
+    ],
+    "e": "Den som kör in på motorväg ska lämna företräde åt trafiken där. Använd accelerationsfältet så att du kan smyga in i samma fart som trafiken.",
+    "i": "motorway",
+    "s": "Påfart"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du har missat avfarten du skulle ta på motorvägen. Vad gör du?",
+    "o": [
+      "Kör vidare till nästa avfart",
+      "Stannar på vägrenen och backar tillbaka",
+      "Vänder i ett överfartsställe i mittremsan",
+      "Saktar in kraftigt och svänger av över spärrområdet"
+    ],
+    "e": "På motorväg är det förbjudet att vända och backa. Kör vidare till nästa avfart och vänd där.",
+    "i": "motorway",
+    "s": "Missad avfart"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du blir plötsligt mycket trött när du kör på motorvägen. Vad gör du?",
+    "o": [
+      "Kör av vid närmaste rastplats eller avfart och vilar",
+      "Stannar på vägrenen med varningsblinkers och vilar en stund",
+      "Öppnar fönstret, sänker värmen och kör vidare till målet",
+      "Dricker kaffe och kör vidare utan paus om det är under en timme kvar"
+    ],
+    "e": "Det är förbjudet att stanna på motorväg utom i nödfall. Trötthet går bara att bota med vila, så kör av vid första lämpliga plats.",
+    "i": "tired",
+    "s": "Trött på motorväg"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vilket påstående om att stanna på motorväg stämmer?",
+    "o": [
+      "Det är bara tillåtet i nödfall, till exempel vid motorstopp",
+      "Det är tillåtet på vägrenen om varningsblinkers och varningstriangel används",
+      "Det är tillåtet en kort stund för att läsa kartan eller byta förare",
+      "Det är tillåtet om bilen står helt utanför körfältet på vägrenen"
+    ],
+    "e": "På motorväg får du inte stanna eller parkera annat än på särskilda platser eller i nödsituationer.",
+    "i": "motorway",
+    "s": "Stanna på motorväg"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du ska lämna motorvägen vid nästa avfart. Var sänker du farten?",
+    "o": [
+      "I retardationsfältet, efter att du lämnat motorvägens körfält",
+      "I vänster körfält, innan du byter till höger",
+      "I höger körfält, minst 300 meter före avfarten",
+      "I korsningen i slutet av avfarten"
+    ],
+    "e": "Byt i god tid till högra körfältet och bromsa först i retardationsfältet. Att bromsa på själva motorvägen stör trafiken bakom dig.",
+    "i": "motorway",
+    "s": "Inför avfart"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du har kört om en lastbil på en motorväg med två körfält i din riktning. Vad gör du sedan?",
+    "o": [
+      "Återgår till höger körfält när det kan ske utan fara",
+      "Stannar kvar i vänster körfält så länge du håller hastighetsgränsen",
+      "Kör över till vägrenen för att släppa förbi andra",
+      "Ligger kvar till vänster tills nästa avfart"
+    ],
+    "e": "Utanför tättbebyggt område ska du köra i höger körfält när det är fritt. Vänster körfält används för omkörning.",
+    "i": "overtaking",
+    "s": "Efter omkörning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Vilka får inte färdas på motorväg?",
+    "o": [
+      "Cyklister",
+      "Personbilar med släpvagn",
+      "Lastbilar",
+      "Motorcyklar"
+    ],
+    "e": "Motorväg är bara till för motordrivna fordon som kan och får köra i minst 40 km/h. Cyklister och gående får inte färdas där.",
+    "i": "bicycle",
+    "s": "Förbjudet på motorväg"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Bilen framför dig blinkar vänster och har placerat sig för att svänga vänster. Hur får du köra om?",
+    "o": [
+      "Till höger om bilen, om det finns utrymme",
+      "Till vänster om bilen, eftersom omkörning alltid sker till vänster",
+      "Du får inte köra om den alls",
+      "Över vägrenen till vänster om bilen"
+    ],
+    "e": "Omkörning sker normalt till vänster, men ett fordon som svänger vänster ska köras om till höger.",
+    "i": "overtaking",
+    "s": "Bil svänger vänster"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Var är det förbjudet att köra om?",
+    "o": [
+      "Strax före ett backkrön med skymd sikt",
+      "På en raksträcka med god sikt",
+      "På motorväg med två körfält",
+      "Där mittlinjen är streckad med korta streck"
+    ],
+    "e": "Omkörning är förbjuden strax före ett krön eller en kurva med skymd sikt, eftersom du inte kan se mötande trafik.",
+    "i": "hill",
+    "s": "Omkörningsförbud"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En bil håller på att köra om dig på landsvägen. Vad gör du?",
+    "o": [
+      "Håller till höger och ökar inte farten",
+      "Ökar farten så att omkörningen går fortare",
+      "Bromsar kraftigt för att släppa förbi",
+      "Kör ut mot mitten för att visa att du ser bilen"
+    ],
+    "e": "Den som blir omkörd ska hålla så långt till höger som behövs och får inte öka farten.",
+    "i": "overtaking",
+    "s": "Blir omkörd"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du har påbörjat en omkörning men ser plötsligt mötande trafik som kommer närmare än du räknat med. Vad gör du?",
+    "o": [
+      "Avbryter, bromsar och lägger dig bakom fordonet igen",
+      "Gasar på och tränger dig in framför fordonet",
+      "Fortsätter, eftersom mötande trafik ska bromsa för dig",
+      "Kör ut på vänster vägren och låter mötande passera"
+    ],
+    "e": "Du får bara köra om om det kan ske utan fara. Räcker inte utrymmet ska du avbryta och gå tillbaka bakom fordonet.",
+    "i": "overtaking",
+    "s": "Avbruten omkörning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Får du köra om ett fordon strax före ett obevakat övergångsställe?",
+    "o": [
+      "Nej, det är förbjudet",
+      "Ja, om det inte syns några gående",
+      "Ja, om du håller högst 30 km/h",
+      "Ja, om fordonet du kör om är en buss"
+    ],
+    "e": "Omkörning är förbjuden strax före och på ett obevakat övergångsställe. Fordonet du kör om kan skymma en gående.",
+    "i": "pedestrian",
+    "s": "Före övergångsställe"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du möter en bil på en smal väg. En parkerad bil står på din sida av vägen. Vem bör släppa fram den andra?",
+    "o": [
+      "Du, eftersom hindret står på din sida",
+      "Den mötande, eftersom den kommer från höger",
+      "Den som har störst bil och svårast att backa",
+      "Den som kom fram till hindret sist"
+    ],
+    "e": "Den som har hindret på sin sida bör stanna och släppa fram mötande trafik.",
+    "i": "car",
+    "s": "Smal väg, möte"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du möter en bil i en brant och smal backe där ni inte kan passera varandra. Vem bör i regel stanna och lämna plats?",
+    "o": [
+      "Den som kör nedför",
+      "Den som kör uppför",
+      "Den som har passagerare",
+      "Den som kom in i backen sist"
+    ],
+    "e": "Den som kör uppför har svårare att starta igen i backen. Därför bör den som kör nedför stanna och lämna plats.",
+    "i": "hill",
+    "s": "Brant backe, möte"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör på en smal landsväg och en snabbare bil ligger bakom dig. Vägrenen är bred och fri. Vad får du göra?",
+    "o": [
+      "Köra ut på vägrenen en stund, om det kan ske utan fara",
+      "Ingenting, vägrenen får bara användas av gående och cyklister",
+      "Stanna i körfältet så att bilen kan köra runt dig",
+      "Köra på vägrenen hela vägen, eftersom den är bred och fri"
+    ],
+    "e": "Vägrenen får användas tillfälligt för att underlätta för snabbare trafik att köra om, om det kan ske utan fara.",
+    "i": "car",
+    "s": "Vägren, snabb bil"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör med helljus på en mörk landsväg och en bil kommer emot dig. Vad gör du?",
+    "o": [
+      "Byter till halvljus i god tid före mötet",
+      "Behåller helljuset tills ni har mötts",
+      "Byter till halvljus när ni är jämsides",
+      "Blinkar med helljuset för att varna"
+    ],
+    "e": "Helljus bländar mötande. Byt till halvljus i god tid innan mötet och tänd helljuset igen efteråt.",
+    "i": "headlight",
+    "s": "Möte med helljus"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer till en korsning utan vägmärken eller trafiksignaler. Vem har företräde?",
+    "o": [
+      "Den som kommer från höger",
+      "Den som kommer från vänster",
+      "Den som kör på den bredaste vägen",
+      "Den som kom först till korsningen"
+    ],
+    "e": "Där inget annat är skyltat gäller högerregeln: du har väjningsplikt mot fordon som kommer från höger.",
+    "i": "intersection",
+    "s": "Omärkt korsning"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du har stopplikt men det finns ingen stopplinje. Var stannar du?",
+    "o": [
+      "Före den korsande körbanan, där du har god sikt",
+      "Mitt i korsningen, där du ser åt båda hållen",
+      "Precis vid stoppmärket, även om sikten där är skymd",
+      "Ingenstans, stopplikt gäller bara där det finns stopplinje"
+    ],
+    "e": "Utan stopplinje stannar du omedelbart före den korsande körbanan, på en plats där du har god sikt åt sidorna.",
+    "i": "sign-stopp",
+    "s": "Stopplikt, ingen linje"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "En gående är på väg ut på ett obevakat övergångsställe framför dig. Vad gör du?",
+    "o": [
+      "Saktar in och stannar så att hen kan gå över säkert",
+      "Kör förbi innan hen hunnit ut i körbanan",
+      "Fortsätter, hen ska vänta på dig",
+      "Byter körfält och passerar framför hen"
+    ],
+    "e": "Vid obevakat övergångsställe ska du lämna företräde åt gående som är ute på eller på väg ut på övergångsstället.",
+    "i": "pedestrian",
+    "s": "Övergångsställe"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Hur nära före ett övergångsställe får du som närmast parkera?",
+    "o": [
+      "10 meter",
+      "5 meter",
+      "15 meter",
+      "20 meter"
+    ],
+    "e": "Du får inte stanna eller parkera på ett övergångsställe eller närmare än 10 meter före det.",
+    "i": "parking",
+    "s": "Nära övergångsställe"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kommer ikapp en cyklist på en smal landsväg samtidigt som en bil kommer emot dig. Vad gör du?",
+    "o": [
+      "Ligger kvar bakom cyklisten tills bilen har passerat, och kör sedan om",
+      "Kör om direkt men håller minst en halv meters sidoavstånd till cyklisten",
+      "Kör om, eftersom den mötande bilen ska sakta in för den som kör om",
+      "Tutar så att cyklisten flyttar ut på vägrenen och kör sedan om"
+    ],
+    "e": "Du får bara köra om när det kan ske utan fara och med tillräckligt sidoavstånd. Vänta bakom cyklisten tills mötet är klart.",
+    "i": "bicycle",
+    "s": "Cyklist och möte"
+  },
+  {
+    "c": "Trafikregler",
+    "q": "Du kör på en landsväg utanför tättbebyggt område. Det finns ingen hastighetsskylt. Vilken hastighet får du högst köra i?",
+    "o": [
+      "70 km/h",
+      "50 km/h",
+      "80 km/h",
+      "100 km/h"
+    ],
+    "e": "Bashastigheten är 70 km/h utanför tättbebyggt område och 50 km/h inom, om inget annat är skyltat.",
+    "i": "speed",
+    "s": "Fart utanför tätort"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du ska byta till vänster körfält på motorvägen. Vad gör du innan du svänger ut?",
+    "o": [
+      "Tittar i speglarna och över vänster axel",
+      "Tittar i backspegeln och vänster sidospegel, det räcker på motorväg",
+      "Blinkar och kör ut när blinkern har gått tre gånger",
+      "Tittar bara i vänster sidospegel, eftersom den är vidvinklad"
+    ],
+    "e": "Speglarna visar inte allt. Ett fordon kan finnas i döda vinkeln, så titta snabbt över axeln innan du byter körfält.",
+    "i": "mirror",
+    "s": "Byta körfält"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Varför är det farligt att stå strax till höger om en lastbil som ska svänga höger i en korsning?",
+    "o": [
+      "Föraren kan ha svårt att se dig i speglarna",
+      "Lastbilen måste alltid svänga ut till vänster först",
+      "Lastbilen har alltid företräde i korsningar",
+      "Lastbilens bromsljus syns sämre från sidan"
+    ],
+    "e": "Stora fordon har stora döda vinklar, särskilt längs höger sida. Stanna hellre bakom och låt lastbilen svänga klart.",
+    "i": "mirror",
+    "s": "Bredvid lastbil"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Varför ska du vara extra uppmärksam på motorcyklar när du byter körfält?",
+    "o": [
+      "De är smala och kan lätt döljas i döda vinkeln",
+      "De accelererar långsamt och blir ofta liggande bredvid dig",
+      "De får alltid köra mellan körfälten",
+      "De syns bara i backspegeln och aldrig i sidospeglarna"
+    ],
+    "e": "En motorcykel tar liten plats och kan helt försvinna i döda vinkeln. Kolla över axeln varje gång.",
+    "i": "motorcycle",
+    "s": "Motorcyklar"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du har tunga väskor lösa i baksätet. Vad händer vid en kraftig inbromsning eller krock?",
+    "o": [
+      "De kan slungas framåt med stor kraft och skada passagerarna",
+      "De stannar kvar, eftersom ryggstöden fångar upp dem",
+      "Inget farligt händer om alla i bilen har bälte på sig",
+      "De påverkar bara bromssträckan och inte säkerheten för de som sitter i bilen"
+    ],
+    "e": "Lös last får en enorm kraft vid krock. Lägg tung last i bagageutrymmet, längst fram mot ryggstödet, och säkra den.",
+    "i": "load",
+    "s": "Lösa väskor"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Lasten skjuter ut mer än en meter bakom bilen. Vad gäller?",
+    "o": [
+      "Lasten ska märkas ut så att den syns tydligt",
+      "Det är alltid förbjudet",
+      "Det räcker att köra med varningsblinkers",
+      "Inga särskilda regler gäller för personbil"
+    ],
+    "e": "Last som sticker ut mer än en meter bakom fordonet ska markeras, i mörker med en röd lykta eller reflex.",
+    "i": "load",
+    "s": "Utskjutande last"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du har lastat tungt på takräcket. Hur påverkar det bilen?",
+    "o": [
+      "Tyngdpunkten blir högre och bilen blir känsligare i kurvor",
+      "Bilen blir stabilare i kurvor eftersom trycket mot vägen ökar",
+      "Bromssträckan blir kortare eftersom bilen trycks ner mot vägen",
+      "Bilen påverkas inte så länge lasten är ordentligt fastspänd"
+    ],
+    "e": "Last på taket höjer tyngdpunkten. Kör lugnare, särskilt i kurvor och vid blåst, och följ biltillverkarens maxlast för taket.",
+    "i": "load",
+    "s": "Takräcke"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "En 12-åring åker med dig och vill inte ha bälte. Vem ansvarar för att barnet är fastspänt?",
+    "o": [
+      "Du som förare",
+      "Barnet själv",
+      "Barnets vårdnadshavare, även om de inte är med",
+      "Ingen, eftersom barnet är över 10 år"
+    ],
+    "e": "Föraren ansvarar för att passagerare under 15 år använder bälte eller annan skyddsanordning.",
+    "i": "seatbelt",
+    "s": "Barn och bälte"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Ett barn som är 130 cm långt ska åka i framsätet. Krockkudden framför sätet är aktiverad. Vad gäller?",
+    "o": [
+      "Barnet får inte sitta där",
+      "Barnet får sitta där om det har bälte",
+      "Barnet får sitta där om sätet skjuts bakåt",
+      "Barnet får sitta där vid korta resor"
+    ],
+    "e": "Barn som är kortare än 140 cm får inte sitta framför en aktiverad krockkudde.",
+    "i": "child-seat",
+    "s": "Barn i framsätet"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Hur länge rekommenderas barn att åka bakåtvänt i bil?",
+    "o": [
+      "Till minst 4 års ålder",
+      "Till 1 års ålder",
+      "Tills barnet kan gå",
+      "Tills barnet väger 9 kg och kan sitta själv"
+    ],
+    "e": "Bakåtvänd bilbarnstol skyddar huvud och nacke bäst. Rekommendationen är att barn åker bakåtvänt till minst 4 års ålder.",
+    "i": "child-seat",
+    "s": "Bakåtvänt"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Hur ska bilbältet sitta för att skydda bäst?",
+    "o": [
+      "Höftdelen lågt över höften och diagonaldelen över axel och bröst",
+      "Höftdelen över magen och diagonaldelen mot halsen",
+      "Diagonaldelen bakom ryggen och höftdelen stramt över midjan",
+      "Löst över kroppen, så att du kan vrida dig och se döda vinkeln"
+    ],
+    "e": "Bältet ska sitta stramt, lågt över höftbenen och över axel och bröstkorg. Fel placering kan ge skador vid krock.",
+    "i": "seatbelt",
+    "s": "Bältets läge"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Hur bör en gravid person använda bilbältet?",
+    "o": [
+      "Höftdelen under magen, så lågt som möjligt",
+      "Höftdelen över magen, så att den inte trycker mot höfterna",
+      "Bara diagonaldelen, med höftdelen bakom ryggen",
+      "Inget bälte alls under de sista månaderna av graviditeten"
+    ],
+    "e": "Höftbältet ska ligga lågt under magen, mot höftbenen. Bälte ska alltid användas även under graviditet.",
+    "i": "seatbelt",
+    "s": "Gravid och bälte"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Du kör i 90 km/h och tittar bort i en sekund. Ungefär hur långt hinner bilen?",
+    "o": [
+      "25 meter",
+      "9 meter",
+      "12,5 meter",
+      "50 meter"
+    ],
+    "e": "90 km/h är 25 meter per sekund. En sekunds ouppmärksamhet ger alltså 25 meter i blindo.",
+    "i": "speed",
+    "s": "Blick bort"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Vilket avstånd bör du minst hålla till bilen framför vid normala förhållanden?",
+    "o": [
+      "Tre sekunder",
+      "En sekund",
+      "Fem meter",
+      "En billängd per 50 km/h"
+    ],
+    "e": "Tresekundersregeln ger tid att reagera och bromsa. Öka avståndet vid halka, regn och mörker.",
+    "i": "distance",
+    "s": "Minsta avstånd"
+  },
+  {
+    "c": "Säkerhet",
+    "q": "Bilen får motorstopp på motorvägen och du har stannat på vägrenen. Var ska du och passagerarna vara medan ni väntar på hjälp?",
+    "o": [
+      "Utanför bilen, bakom räcket eller en bit från vägen",
+      "Kvar i bilen med bältet på",
+      "Bakom bilen, så att ni syns för trafiken",
+      "Framför bilen, så att ni syns för bärgaren"
+    ],
+    "e": "En stillastående bil på vägrenen kan bli påkörd. Gå ut på höger sida och ställ er bakom räcket eller långt från vägen.",
+    "i": "warning-triangle",
+    "s": "Stopp på motorväg"
+  },
+  {
+    "c": "Människan",
+    "q": "Dina kompisar i bilen hejar på dig att köra fortare på landsvägen. Vad är rätt att göra?",
+    "o": [
+      "Hålla en säker fart, du som förare har ansvaret",
+      "Öka lite för att inte verka feg inför kompisarna",
+      "Öka farten lite, men bara på raksträckor med god sikt och ingen trafik",
+      "Låta en av kompisarna ta över ratten en stund"
+    ],
+    "e": "Grupptryck får många att ta risker de annars inte skulle ta. Föraren ansvarar för bilen och passagerarnas säkerhet.",
+    "i": "car",
+    "s": "Grupptryck"
+  },
+  {
+    "c": "Människan",
+    "q": "Varför löper nyblivna förare större risk att råka ut för olyckor?",
+    "o": [
+      "De saknar erfarenhet och överskattar ofta sin förmåga",
+      "De kör oftast långsammare än trafikrytmen och blir påkörda",
+      "De kan reglerna sämre än förare som har kört i många år",
+      "De kör oftare på motorväg, där olyckorna är som flest"
+    ],
+    "e": "Nya förare har inte hunnit bygga upp erfarenhet att upptäcka risker i tid, och många tror att de kör bättre än de gör.",
+    "i": "license",
+    "s": "Nya förare"
+  },
+  {
+    "c": "Människan",
+    "q": "En förare säger: «Jag har kört fort många gånger och aldrig råkat ut för något.» Vad visar det?",
+    "o": [
+      "Att hen tolkar tur som skicklighet och underskattar risken",
+      "Att hen är en ovanligt säker förare som kan köra fortare",
+      "Att hög fart inte påverkar olycksrisken för vana förare",
+      "Att hen har samlat tillräckligt med erfarenhet för att köra fort"
+    ],
+    "e": "Att inget har hänt hittills betyder inte att risken är liten. Riskbeteende förstärks ofta när det går bra några gånger.",
+    "i": "speed",
+    "s": "Kört fort förut"
+  },
+  {
+    "c": "Människan",
+    "q": "Du är sen till ett viktigt möte. Vad är klokast?",
+    "o": [
+      "Acceptera förseningen och kör som vanligt",
+      "Köra fortare för att ta igen tiden",
+      "Köra om oftare än du brukar",
+      "Ringa och meddela med mobilen i handen under körning"
+    ],
+    "e": "Stress gör att man tar större risker och missar saker. Planera med marginal och låt hellre mötet vänta.",
+    "i": "car",
+    "s": "Sen till möte"
+  },
+  {
+    "c": "Människan",
+    "q": "En bil ligger mycket nära bakom dig och blinkar med ljuset. Vad gör du?",
+    "o": [
+      "Behåller lugnet och släpper förbi när det går",
+      "Bromsar till lätt för att visa att avståndet är för kort",
+      "Ökar farten till hastighetsgränsen så att avståndet ökar",
+      "Saktar in rejält så att föraren måste köra om"
+    ],
+    "e": "Låt inte någon annans beteende styra dina känslor. Att bromsa eller tävla ökar risken för olycka.",
+    "i": "distance",
+    "s": "Nära bakom dig"
+  },
+  {
+    "c": "Människan",
+    "q": "Du har just haft ett upprivande gräl och känner dig väldigt arg. Vad bör du göra innan du kör?",
+    "o": [
+      "Vänta tills du har lugnat ner dig",
+      "Köra direkt för att komma bort",
+      "Spela hög musik så att du tänker på annat",
+      "Köra en extra lång sträcka för att varva ner"
+    ],
+    "e": "Starka känslor som ilska och sorg försämrar omdömet och uppmärksamheten. Kör hellre när du är lugn.",
+    "i": "tired",
+    "s": "Arg före körning"
+  },
+  {
+    "c": "Människan",
+    "q": "Vid vilken alkoholhalt i blodet gör du dig skyldig till rattfylleri?",
+    "o": [
+      "0,2 promille",
+      "0,5 promille",
+      "0,8 promille",
+      "1,0 promille"
+    ],
+    "e": "Gränsen för rattfylleri är 0,2 promille. Från 1,0 promille räknas det som grovt rattfylleri.",
+    "i": "alcohol",
+    "s": "Rattfylleri"
+  },
+  {
+    "c": "Människan",
+    "q": "Varför bör du hålla hastighetsgränsen även när vägen känns säker och tom?",
+    "o": [
+      "Gränsen tar hänsyn till risker du inte ser, t.ex. utfarter och vilt",
+      "Gränsen gäller bara när trafiken är tät eller sikten är dålig",
+      "Det är bara viktigt inom tättbebyggt område där det finns gående",
+      "Erfarna förare får överskrida den lite när vägen är tom och torr"
+    ],
+    "e": "Hastighetsgränser bygger på vägens hela riskbild. Hur säkert det känns säger lite om hur säkert det är.",
+    "i": "speed",
+    "s": "Tom väg"
+  },
+  {
+    "c": "Fordon",
+    "q": "Med B-körkort, hur tungt släp får du alltid dra, oavsett bilens vikt?",
+    "o": [
+      "Ett släp med totalvikt högst 750 kg",
+      "Ett släp med totalvikt högst 1 000 kg",
+      "Ett släp med totalvikt högst 1 500 kg",
+      "Ett släp med tjänstevikt högst 750 kg"
+    ],
+    "e": "Med B får du alltid dra ett lätt släp med totalvikt högst 750 kg, så länge bilen får dra det.",
+    "i": "trailer",
+    "s": "Släp med B"
+  },
+  {
+    "c": "Fordon",
+    "q": "Bilen har totalvikt 1 900 kg och släpet totalvikt 1 400 kg. Vilken behörighet behöver du minst?",
+    "o": [
+      "B",
+      "B96",
+      "BE",
+      "C1"
+    ],
+    "e": "Ekipagets sammanlagda totalvikt är 3 300 kg. Med B får släpet väga mer än 750 kg om ekipaget är högst 3 500 kg.",
+    "i": "trailer",
+    "s": "1 900 + 1 400 kg"
+  },
+  {
+    "c": "Fordon",
+    "q": "Bilen har totalvikt 2 000 kg och släpet totalvikt 1 600 kg. Vilken behörighet behöver du minst?",
+    "o": [
+      "B96",
+      "B",
+      "BE",
+      "C1"
+    ],
+    "e": "Ekipaget väger 3 600 kg, vilket är mer än 3 500 kg. B96 gäller för ekipage upp till 4 250 kg.",
+    "i": "license",
+    "s": "2 000 + 1 600 kg"
+  },
+  {
+    "c": "Fordon",
+    "q": "Ekipagets sammanlagda totalvikt är 4 600 kg och släpet väger högst 3 500 kg. Vilken behörighet krävs?",
+    "o": [
+      "BE",
+      "B96",
+      "B",
+      "C1"
+    ],
+    "e": "B96 räcker bara till 4 250 kg. Med BE får du dra ett släp med totalvikt högst 3 500 kg.",
+    "i": "license",
+    "s": "4 600 kg ekipage"
+  },
+  {
+    "c": "Fordon",
+    "q": "Var hittar du uppgifter om hur tungt släp just din bil får dra?",
+    "o": [
+      "I bilens registreringsbevis",
+      "I körkortet, under behörigheter",
+      "I släpvagnens registreringsbevis",
+      "På skylten vid tankluckan"
+    ],
+    "e": "Bilens högsta tillåtna släpvagnsvikt står i bilens registreringsbevis och får inte överskridas, även om körkortet skulle tillåta mer.",
+    "i": "trailer",
+    "s": "Släpvikt, var"
+  },
+  {
+    "c": "Fordon",
+    "q": "Hur bör lasten placeras på ett släp?",
+    "o": [
+      "Tyngst över axeln, något framåt, så att kultrycket blir lagom",
+      "Tyngst längst bak, så att dragkroken avlastas och slingring minskar",
+      "Tyngst högt upp, så att mer last får plats under",
+      "Tyngst på ena sidan, så att det går lätt att lasta av"
+    ],
+    "e": "Rätt fördelad last ger lagom kultryck på dragkroken. För lite tryck kan få släpet att slingra.",
+    "i": "load",
+    "s": "Last på släp"
+  },
+  {
+    "c": "Fordon",
+    "q": "Vilken hastighet får en personbil med släp högst köra i?",
+    "o": [
+      "80 km/h",
+      "70 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "e": "En personbil som drar släpvagn får köras i högst 80 km/h, även där skyltad hastighet är högre.",
+    "i": "trailer",
+    "s": "Fart med släp"
+  },
+  {
+    "c": "Fordon",
+    "q": "Släpet är bredare än bilen och du ser inte bakåt längs sidorna i de vanliga speglarna. Vad gör du?",
+    "o": [
+      "Monterar extra backspeglar som ger sikt bakåt",
+      "Vevar ner fönstret och tittar ut",
+      "Litar på att andra ser släpet",
+      "Kör bara på vägar med ett körfält"
+    ],
+    "e": "Föraren ska ha god sikt bakåt. När släpet skymmer behövs förlängda eller extra backspeglar.",
+    "i": "mirror",
+    "s": "Brett släp"
+  },
+  {
+    "c": "Miljö",
+    "q": "Varför är det bra att använda motorvärmare när det är kallt?",
+    "o": [
+      "Motorn blir varm snabbare, så avgaser och förbrukning minskar",
+      "Bilen får mer effekt i uppförsbackar tills motorn har blivit varm",
+      "Däcken blir varmare och får därför bättre grepp på is och snö",
+      "Batteriet laddas upp medan bilen står, så att den startar lättare"
+    ],
+    "e": "En kall motor släpper ut mycket mer avgaser och drar mer bränsle. Motorvärmaren kortar tiden tills motorn är varm.",
+    "i": "snow",
+    "s": "Motorvärmare"
+  },
+  {
+    "c": "Miljö",
+    "q": "När släpper en bensinbil ut mest avgaser per kilometer?",
+    "o": [
+      "De första kilometrarna efter en kallstart",
+      "När den kör jämnt i 80 km/h på landsväg",
+      "När motorn har nått full driftstemperatur",
+      "Under långa motorvägsresor"
+    ],
+    "e": "Katalysatorn fungerar dåligt innan den blivit varm. Därför ger korta resor med kall motor höga utsläpp per kilometer.",
+    "i": "engine",
+    "s": "Avgaser, när"
+  },
+  {
+    "c": "Miljö",
+    "q": "Hur värmer du upp motorn på bästa sättet en kall morgon?",
+    "o": [
+      "Kör iväg lugnt direkt efter start",
+      "Låter motorn gå på tomgång i tio minuter",
+      "Varvar upp motorn några gånger innan du kör",
+      "Kör med höga varv de första kilometrarna"
+    ],
+    "e": "Motorn blir varm fortare när den belastas lätt. Tomgångskörning ger onödiga utsläpp och är förbjuden på många håll.",
+    "i": "engine",
+    "s": "Kall motor"
+  },
+  {
+    "c": "Miljö",
+    "q": "Hur kan ruttplanering minska miljöpåverkan?",
+    "o": [
+      "Du undviker omvägar och köer och kan samla ärenden i en resa",
+      "Du kan köra fortare på större vägar utan att förbruka mer bränsle",
+      "Du behöver inte tanka lika ofta, oavsett hur du kör",
+      "Du slipper använda motorvärmare eftersom resan blir kortare"
+    ],
+    "e": "Färre och kortare resor ger mindre bränsle och färre kallstarter. Att samla ärenden är ett enkelt sätt att spara.",
+    "i": "fuel",
+    "s": "Ruttplanering"
+  },
+  {
+    "c": "Miljö",
+    "q": "Varför är samåkning bra för miljön?",
+    "o": [
+      "Färre bilar behövs, så utsläppen per person minskar",
+      "Bilen drar mindre bränsle per mil när den är tyngre lastad",
+      "Det minskar slitaget på däcken per mil",
+      "Samåkningsbilar får köra i kollektivkörfält"
+    ],
+    "e": "När fler delar på samma bil delas utsläppen på fler personer, och färre bilar betyder också mindre köer.",
+    "i": "leaf",
+    "s": "Samåkning"
+  },
+  {
+    "c": "Miljö",
+    "q": "Du ska göra en kort resa på 2 km en kall vintermorgon. Vilket val är bäst för miljön?",
+    "o": [
+      "Gå eller cykla i stället för att ta bilen",
+      "Ta bilen men strunta i motorvärmaren för att spara el",
+      "Ta bilen och låta den gå på tomgång tills den är varm",
+      "Ta bilen och köra extra lugnt hela vägen"
+    ],
+    "e": "Korta resor med kall motor ger höga utsläpp per kilometer. Den bästa resan för miljön är den du gör utan bil.",
+    "i": "leaf",
+    "s": "Kort resa"
+  }
+]
